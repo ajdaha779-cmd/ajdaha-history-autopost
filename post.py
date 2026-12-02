@@ -17,7 +17,8 @@ SCHED = os.path.join(BASE, "schedule.json")
 POSTED = os.path.join(BASE, "data", "posted.json")
 VIDS = os.path.join(BASE, "videos")
 BAKU = datetime.timezone(datetime.timedelta(hours=4))
-YT_AHEAD = datetime.timedelta(hours=8)
+YT_AHEAD = datetime.timedelta(days=30)  # грузим заранее как отложенные (publishAt)
+YT_PER_DAY = 5  # лимит Google: ~6 загрузок в сутки на проект, берём с запасом
 LATE = datetime.timedelta(hours=48)
 COMMENTS = os.path.join(BASE, "comments.json")
 # серии: «продолжение завтра» (пункт 4)
@@ -91,19 +92,29 @@ def run():
     sched, posted = load(SCHED, []), load(POSTED, {})
     now = datetime.datetime.now(BAKU)
     ig_done_this_run = False
+    pt_day = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=8)).date().isoformat()  # квота сбрасывается в полночь по Тихоокеанскому
+    quota = posted.setdefault("_yt_quota", {})
+    if quota.get("day") != pt_day:
+        quota.clear(); quota.update({"day": pt_day, "n": 0})
     for it in sched:
         if it.get("pending"):
             continue  # ролик ещё делается — место в расписании держим
         when = datetime.datetime.fromisoformat(it["publish_baku"]).replace(tzinfo=BAKU)
         st = posted.setdefault(it["key"], {})
         # YouTube
-        if os.environ.get("YT_REFRESH_TOKEN") and "yt" not in st and "yt_err" not in st and when - now <= YT_AHEAD:
+        if os.environ.get("YT_REFRESH_TOKEN") and "yt" not in st and "yt_err" not in st and when - now <= YT_AHEAD and quota["n"] < YT_PER_DAY:
             try:
                 at = when.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") if when > now + datetime.timedelta(minutes=15) else None
                 vid = youtube.upload(video(it), it["title"], yt_description(it, posted), it["tags"], publish_at=at)
                 st["yt"], st["yt_at"] = vid, (at or "сразу")
+                quota["n"] += 1
                 log(f"YouTube ✓ {it['key']} → {vid} ({st['yt_at']})")
             except Exception as e:
+                if "quotaExceeded" in str(e) or "uploadLimitExceeded" in str(e):
+                    quota["n"] = YT_PER_DAY
+                    log("YouTube: дневной лимит загрузок исчерпан — продолжу завтра")
+                    save(POSTED, posted)
+                    continue
                 st["yt_try"] = st.get("yt_try", 0) + 1
                 log(f"YouTube ✗ {it['key']}: {e}")
                 if st["yt_try"] >= 3:

@@ -7,7 +7,7 @@
   python youtube.py upload ролик.mp4 "Название" "Описание" [--publish-at 2026-11-20T15:00:00Z]
   python youtube.py comments VIDEO_ID
 """
-import json, os, ssl, sys, urllib.parse, urllib.request
+import json, os, ssl, sys, urllib.error, urllib.parse, urllib.request
 import certifi
 
 BASE = os.path.dirname(os.path.abspath(__file__))
@@ -37,8 +37,11 @@ def call(method, path, token, params=None, body=None, headers=None):
         data = json.dumps(body).encode()
         h["Content-Type"] = "application/json; charset=UTF-8"
     req = urllib.request.Request(url, data=data, headers=h, method=method)
-    with urllib.request.urlopen(req, context=SSL, timeout=120) as r:
-        return r, r.read()
+    try:
+        with urllib.request.urlopen(req, context=SSL, timeout=120) as r:
+            return r, r.read()
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"{e.code}: {e.read().decode(errors='replace')[:400]}") from None
 
 
 def upload(path, title, description, tags=(), publish_at=None, token=None):
