@@ -24,7 +24,10 @@ COMMENTS = os.path.join(BASE, "comments.json")
 SERIES = {"36_jalaladdin": ("Герои Великой степи", 1, 5, "Бейбарс"), "37_baybars": ("Герои Великой степи", 2, 5, "Тимур-Малик"),
           "38_timurmalik": ("Герои Великой степи", 3, 5, "Ширак"), "39_shirak": ("Герои Великой степи", 4, 5, "Кенесары"),
           "40_kenesary": ("Герои Великой степи", 5, 5, None), "41_david": ("Кавказ", 1, 4, "Шах Исмаил"),
-          "42_ismail": ("Кавказ", 2, 4, "Вардан Мамиконян"), "43_vardan": ("Кавказ", 3, 4, "Хаджи-Мурат"), "44_hadjimurat": ("Кавказ", 4, 4, None)}
+          "42_ismail": ("Кавказ", 2, 4, "Вардан Мамиконян"), "43_vardan": ("Кавказ", 3, 4, "Хаджи-Мурат"), "44_hadjimurat": ("Кавказ", 4, 4, None),
+          "W1_khutulun": ("Женщины-правительницы", 1, 5, "Мандухай-хатун"), "W2_mandukhai": ("Женщины-правительницы", 2, 5, "Царица Тамара"),
+          "W3_tamar": ("Женщины-правительницы", 3, 5, "Туркан-хатун"), "W4_turkan": ("Женщины-правительницы", 4, 5, "Сююмбике"),
+          "W5_suyumbike": ("Женщины-правительницы", 5, 5, None)}
 
 
 def series_line(key):
@@ -38,7 +41,7 @@ def series_line(key):
         when = "выйдет скоро"
         if cur and nx:
             d0, d1 = datetime.date.fromisoformat(cur["publish_baku"][:10]), datetime.date.fromisoformat(nx["publish_baku"][:10])
-            when = "выйдет сегодня вечером" if d1 == d0 else "выйдет завтра" if (d1 - d0).days == 1 else f"выйдет {d1.day}.{d1.month:02d}"
+            when = "выйдет сегодня" if d1 == d0 else "выйдет завтра" if (d1 - d0).days == 1 else f"выйдет {d1.day}.{d1.month:02d}"
         return f"📺 Серия «{name}», часть {n} из {total}. ▶️ Часть {n + 1} — {nxt} — {when}. Подпишись, чтобы не пропустить!\n\n"
     return f"📺 Серия «{name}», финальная часть {n} из {total}. Все части — на канале.\n\n"
 
@@ -89,6 +92,8 @@ def run():
     now = datetime.datetime.now(BAKU)
     ig_done_this_run = False
     for it in sched:
+        if it.get("pending"):
+            continue  # ролик ещё делается — место в расписании держим
         when = datetime.datetime.fromisoformat(it["publish_baku"]).replace(tzinfo=BAKU)
         st = posted.setdefault(it["key"], {})
         # YouTube
