@@ -3,7 +3,7 @@
 import datetime, json, os, re
 EP = os.path.expanduser("~/Downloads/spira_like/episodes")
 START = datetime.date(2026, 12, 3)
-DAYS = [["37_baybars", "38_timurmalik"], ["K01_mongol_knight", "39_shirak", "40_kenesary"],
+DAYS = [[None, "37_baybars", "38_timurmalik"], ["K01_mongol_knight", "39_shirak", "40_kenesary"],
         ["35_ablai", "B02_anyrakay", "L02_steppe_heroes"], ["32_kurmanjan", "W1_khutulun", "B01_talas"],
         ["31_ulugbek", "W2_mandukhai", "19_babur"], ["27_nadir", "W3_tamar", "B04_dandanaqan"],
         ["B05_geoktepe", "W4_turkan", "41_david"], ["42_ismail", "W5_suyumbike", "43_vardan"],
@@ -23,7 +23,8 @@ COUNTRY = {"36_jalaladdin": "UZ", "37_baybars": "KZ", "38_timurmalik": "TJ", "K0
 SKIP = set(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "already_posted.json"))))
 out = []
 for d, day in enumerate(DAYS):
-    for s, ep in enumerate([e for e in day if e not in SKIP]):
+    for s, ep in enumerate(day):
+        if ep is None or ep in SKIP: continue
         folder = os.path.join(EP, ep)
         vids = [f for f in os.listdir(folder) if f.endswith("_v1.mp4")] if os.path.isdir(folder) else []
         if not vids or not os.path.exists(os.path.join(folder, "post.txt")):
