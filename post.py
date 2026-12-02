@@ -22,9 +22,9 @@ YT_PER_DAY = 5  # лимит Google: ~6 загрузок в сутки на пр
 LATE = datetime.timedelta(hours=48)
 COMMENTS = os.path.join(BASE, "comments.json")
 # серии: «продолжение завтра» (пункт 4)
-SERIES = {"36_jalaladdin": ("Герои Великой степи", 1, 5, "Бейбарс"), "37_baybars": ("Герои Великой степи", 2, 5, "Тимур-Малик"),
-          "38_timurmalik": ("Герои Великой степи", 3, 5, "Ширак"), "39_shirak": ("Герои Великой степи", 4, 5, "Кенесары"),
-          "40_kenesary": ("Герои Великой степи", 5, 5, None), "41_david": ("Кавказ", 1, 4, "Шах Исмаил"),
+SERIES = {"37_baybars": ("Герои Великой степи", 1, 4, "Тимур-Малик"),
+          "38_timurmalik": ("Герои Великой степи", 2, 4, "Ширак"), "39_shirak": ("Герои Великой степи", 3, 4, "Кенесары"),
+          "40_kenesary": ("Герои Великой степи", 4, 4, None), "41_david": ("Кавказ", 1, 4, "Шах Исмаил"),
           "42_ismail": ("Кавказ", 2, 4, "Вардан Мамиконян"), "43_vardan": ("Кавказ", 3, 4, "Хаджи-Мурат"), "44_hadjimurat": ("Кавказ", 4, 4, None),
           "W1_khutulun": ("Женщины-правительницы", 1, 5, "Мандухай-хатун"), "W2_mandukhai": ("Женщины-правительницы", 2, 5, "Царица Тамара"),
           "W3_tamar": ("Женщины-правительницы", 3, 5, "Туркан-хатун"), "W4_turkan": ("Женщины-правительницы", 4, 5, "Сююмбике"),
@@ -79,7 +79,7 @@ def asset_url(item):
 
 def yt_description(item, posted):
     d = series_line(item["key"]) + item["description"]
-    if item["key"].startswith(("36_", "37_", "38_", "39_", "40_")) and posted.get("L02_steppe_heroes", {}).get("yt"):
+    if item["key"].startswith(("37_", "38_", "39_", "40_")) and posted.get("L02_steppe_heroes", {}).get("yt"):
         d += f"\n\n🎬 Вся серия одним фильмом: https://youtu.be/{posted['L02_steppe_heroes']['yt']}"
     return d
 
@@ -155,7 +155,7 @@ def run():
     l02 = posted.get("L02_steppe_heroes", {}).get("yt")
     if l02 and not posted.get("_l02_links"):
         for it in sched:
-            if it["key"].startswith(("36_", "37_", "38_", "39_", "40_")) and posted.get(it["key"], {}).get("yt"):
+            if it["key"].startswith(("37_", "38_", "39_", "40_")) and posted.get(it["key"], {}).get("yt"):
                 try:
                     youtube.update_description(posted[it["key"]]["yt"], it["title"], yt_description(it, posted), it["tags"])
                 except Exception as e:
