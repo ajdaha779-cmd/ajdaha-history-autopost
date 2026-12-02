@@ -60,7 +60,7 @@ def run():
         when = datetime.datetime.fromisoformat(it["publish_baku"]).replace(tzinfo=BAKU)
         st = posted.setdefault(it["key"], {})
         # YouTube
-        if "yt" not in st and "yt_err" not in st and when - now <= YT_AHEAD:
+        if os.environ.get("YT_REFRESH_TOKEN") and "yt" not in st and "yt_err" not in st and when - now <= YT_AHEAD:
             try:
                 at = when.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") if when > now + datetime.timedelta(minutes=15) else None
                 vid = youtube.upload(video(it), it["title"], yt_description(it, posted), it["tags"], publish_at=at)
@@ -73,7 +73,7 @@ def run():
                     st["yt_err"] = str(e)[:300]
             save(POSTED, posted)
         # Instagram
-        if it["instagram"] and "ig" not in st and "ig_err" not in st and when <= now and not ig_done_this_run:
+        if os.environ.get("IG_TOKEN") and os.environ.get("IG_USER_ID") and it["instagram"] and "ig" not in st and "ig_err" not in st and when <= now and not ig_done_this_run:
             if now - when > LATE:
                 st["ig_err"] = "опоздал больше чем на 48 ч"
             else:
