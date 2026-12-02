@@ -41,6 +41,10 @@ def video(item):
     return path
 
 
+def asset_url(item):
+    return f"https://github.com/ajdaha779-cmd/ajdaha-history-autopost/releases/download/videos/{item['asset']}"
+
+
 def yt_description(item, posted):
     d = item["description"]
     if item["key"].startswith(("36_", "37_", "38_", "39_", "40_")) and posted.get("L02_steppe_heroes", {}).get("yt"):
@@ -79,7 +83,7 @@ def run():
             else:
                 ig_done_this_run = True
                 try:
-                    mid = instagram.publish_reel(video(it), ig_caption(it))
+                    mid = instagram.publish_reel(asset_url(it), ig_caption(it))
                     st["ig"] = mid
                     log(f"Instagram ✓ {it['key']} → {mid}")
                 except Exception as e:
@@ -116,6 +120,6 @@ if __name__ == "__main__":
         status()
     elif cmd == "test-ig":
         it = [i for i in load(SCHED, []) if i["key"] == sys.argv[2]][0]
-        print(instagram.publish_reel(video(it), ig_caption(it)))
+        print(instagram.publish_reel(asset_url(it), ig_caption(it)))
     else:
         run()

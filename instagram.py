@@ -23,13 +23,11 @@ def http(method, url, params=None, headers=None, body=None, timeout=120):
         raise RuntimeError(f"{e.code}: {e.read().decode(errors='replace')[:400]}") from None
 
 
-def publish_reel(path, caption):
+def publish_reel(video_url, caption):
+    """Instagram сам забирает ролик по публичной ссылке (прямая загрузка ломается на роликах длиннее ~35 с)."""
     tok, uid = os.environ["IG_TOKEN"].strip(), os.environ["IG_USER_ID"].strip()
-    size = os.path.getsize(path)
     cid = http("POST", f"{API}/{uid}/media", {"media_type": "REELS", "caption": caption, "share_to_feed": "true",
-                                               "upload_type": "resumable", "access_token": tok})["id"]
-    with open(path, "rb") as f:
-        http("POST", f"{RUPLOAD}/{cid}", body=f.read(), timeout=900, headers={"Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(size)})
+                                               "video_url": video_url, "access_token": tok})["id"]
     for _ in range(90):
         st = http("GET", f"{API}/{cid}", {"fields": "status_code,status", "access_token": tok})
         if st.get("status_code") == "FINISHED":
