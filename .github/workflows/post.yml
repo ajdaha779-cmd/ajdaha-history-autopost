@@ -1,4 +1,4 @@
-name: Aidaha History autopost
+name: Ajdaha History autopost
 on:
   schedule:
     - cron: "7 * * * *"

@@ -1,4 +1,4 @@
-"""Расписание выкладки Aidaha History: 2 ролика в день (12:00 и 20:00 по Баку) в логическом порядке серий.
+"""Расписание выкладки Ajdaha History: 2 ролика в день (12:00 и 20:00 по Баку) в логическом порядке серий.
 Читает post.txt каждого эпизода и пишет schedule.json (название, описание, теги, файл, время)."""
 import datetime, json, os, re
 EP = os.path.expanduser("~/Downloads/spira_like/episodes")

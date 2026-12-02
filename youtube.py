@@ -1,4 +1,4 @@
-"""Aidaha History Uploader — загрузка своих роликов на свой канал YouTube и чтение комментариев под ними (YouTube Data API v3).
+"""Ajdaha History Uploader — загрузка своих роликов на свой канал YouTube и чтение комментариев под ними (YouTube Data API v3).
 
 Ключи: переменные окружения YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (секреты GitHub) или data/youtube_oauth.json.
 Используемые методы: videos.insert (resumable upload), commentThreads.list, comments.insert, channels.list.
