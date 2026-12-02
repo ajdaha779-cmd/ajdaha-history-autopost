@@ -3,7 +3,7 @@
 import datetime, json, os, re
 EP = os.path.expanduser("~/Downloads/spira_like/episodes")
 START = datetime.date(2026, 12, 3)
-DAYS = [["36_jalaladdin", "37_baybars", "38_timurmalik"], ["K01_mongol_knight", "39_shirak", "40_kenesary"],
+DAYS = [["37_baybars", "38_timurmalik"], ["K01_mongol_knight", "39_shirak", "40_kenesary"],
         ["35_ablai", "B02_anyrakay", "L02_steppe_heroes"], ["32_kurmanjan", "W1_khutulun", "B01_talas"],
         ["31_ulugbek", "W2_mandukhai", "19_babur"], ["27_nadir", "W3_tamar", "B04_dandanaqan"],
         ["B05_geoktepe", "W4_turkan", "41_david"], ["42_ismail", "W5_suyumbike", "43_vardan"],
