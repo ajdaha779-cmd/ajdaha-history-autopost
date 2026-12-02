@@ -144,3 +144,11 @@ def update_description(video_id, title, description, tags=(), token=None):
     token = token or access_token()
     body = {"id": video_id, "snippet": {"title": title[:100], "description": description[:5000], "tags": list(tags)[:30], "categoryId": "27"}}
     call("PUT", "videos", token, {"part": "snippet"}, body)
+
+
+def top_comment(video_id, text, token=None):
+    """Первый комментарий канала под своим видео (закрепить через API нельзя — только вручную)."""
+    token = token or access_token()
+    body = {"snippet": {"videoId": video_id, "topLevelComment": {"snippet": {"textOriginal": text}}}}
+    _, raw = call("POST", "commentThreads", token, {"part": "snippet"}, body)
+    return json.loads(raw)["id"]

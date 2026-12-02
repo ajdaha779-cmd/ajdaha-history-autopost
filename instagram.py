@@ -42,3 +42,8 @@ def publish_reel(video_url, caption):
 
 def account(tok, uid):
     return http("GET", f"{API}/{uid}", {"fields": "username,account_type", "access_token": tok})
+
+
+def comment(media_id, text):
+    tok = os.environ["IG_TOKEN"].strip()
+    return http("POST", f"{API}/{media_id}/comments", {"message": text, "access_token": tok})["id"]

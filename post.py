@@ -19,6 +19,34 @@ VIDS = os.path.join(BASE, "videos")
 BAKU = datetime.timezone(datetime.timedelta(hours=4))
 YT_AHEAD = datetime.timedelta(hours=8)
 LATE = datetime.timedelta(hours=48)
+COMMENTS = os.path.join(BASE, "comments.json")
+# серии: «продолжение завтра» (пункт 4)
+SERIES = {"36_jalaladdin": ("Герои Великой степи", 1, 5, "Бейбарс"), "37_baybars": ("Герои Великой степи", 2, 5, "Тимур-Малик"),
+          "38_timurmalik": ("Герои Великой степи", 3, 5, "Ширак"), "39_shirak": ("Герои Великой степи", 4, 5, "Кенесары"),
+          "40_kenesary": ("Герои Великой степи", 5, 5, None), "41_david": ("Кавказ", 1, 4, "Шах Исмаил"),
+          "42_ismail": ("Кавказ", 2, 4, "Вардан Мамиконян"), "43_vardan": ("Кавказ", 3, 4, "Хаджи-Мурат"), "44_hadjimurat": ("Кавказ", 4, 4, None)}
+
+
+def series_line(key):
+    if key not in SERIES:
+        return ""
+    name, n, total, nxt = SERIES[key]
+    if nxt:
+        sched = {i["key"]: i for i in load(SCHED, [])}
+        nk = [k for k, v in SERIES.items() if v[0] == name and v[1] == n + 1]
+        cur, nx = sched.get(key), sched.get(nk[0]) if nk else None
+        when = "выйдет скоро"
+        if cur and nx:
+            d0, d1 = datetime.date.fromisoformat(cur["publish_baku"][:10]), datetime.date.fromisoformat(nx["publish_baku"][:10])
+            when = "выйдет сегодня вечером" if d1 == d0 else "выйдет завтра" if (d1 - d0).days == 1 else f"выйдет {d1.day}.{d1.month:02d}"
+        return f"📺 Серия «{name}», часть {n} из {total}. ▶️ Часть {n + 1} — {nxt} — {when}. Подпишись, чтобы не пропустить!\n\n"
+    return f"📺 Серия «{name}», финальная часть {n} из {total}. Все части — на канале.\n\n"
+
+
+def first_comment(key):
+    c = load(COMMENTS, {}).get(key, "")
+    s = series_line(key).split("Подпишись")[0].strip() if key in SERIES and SERIES[key][3] else ""
+    return (c + ("\n\n" + s if s else "")).strip()
 
 
 def load(p, d):
@@ -46,14 +74,14 @@ def asset_url(item):
 
 
 def yt_description(item, posted):
-    d = item["description"]
+    d = series_line(item["key"]) + item["description"]
     if item["key"].startswith(("36_", "37_", "38_", "39_", "40_")) and posted.get("L02_steppe_heroes", {}).get("yt"):
         d += f"\n\n🎬 Вся серия одним фильмом: https://youtu.be/{posted['L02_steppe_heroes']['yt']}"
     return d
 
 
 def ig_caption(item):
-    return (item["title"].replace("#shorts", "").strip() + "\n\n" + item["description"]).replace("#shorts", "#reels")[:2150]
+    return (item["title"].replace("#shorts", "").strip() + "\n\n" + series_line(item["key"]) + item["description"]).replace("#shorts", "#reels")[:2150]
 
 
 def run():
@@ -76,6 +104,16 @@ def run():
                 if st["yt_try"] >= 3:
                     st["yt_err"] = str(e)[:300]
             save(POSTED, posted)
+        # первый комментарий на YouTube — когда видео уже вышло (пункт 3)
+        if "yt" in st and "yt_c" not in st and when <= now and first_comment(it["key"]):
+            try:
+                youtube.top_comment(st["yt"], first_comment(it["key"])); st["yt_c"] = True
+                log(f"YouTube комментарий ✓ {it['key']}")
+            except Exception as e:
+                st["yt_c_try"] = st.get("yt_c_try", 0) + 1
+                if st["yt_c_try"] >= 3: st["yt_c"] = "ошибка: " + str(e)[:200]
+                log(f"YouTube комментарий ✗ {it['key']}: {e}")
+            save(POSTED, posted)
         # Instagram
         if os.environ.get("IG_TOKEN") and os.environ.get("IG_USER_ID") and it["instagram"] and "ig" not in st and "ig_err" not in st and when <= now and not ig_done_this_run:
             if now - when > LATE:
@@ -86,6 +124,11 @@ def run():
                     mid = instagram.publish_reel(asset_url(it), ig_caption(it))
                     st["ig"] = mid
                     log(f"Instagram ✓ {it['key']} → {mid}")
+                    if first_comment(it["key"]):
+                        try:
+                            instagram.comment(mid, first_comment(it["key"])); st["ig_c"] = True
+                        except Exception as e:
+                            log(f"Instagram комментарий ✗ {it['key']}: {e}")
                 except Exception as e:
                     st["ig_try"] = st.get("ig_try", 0) + 1
                     log(f"Instagram ✗ {it['key']}: {e}")
