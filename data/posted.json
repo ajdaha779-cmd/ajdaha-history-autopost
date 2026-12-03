@@ -1,6 +1,6 @@
 {
  "_yt_quota": {
-  "day": "2026-12-02",
+  "day": "2026-12-03",
   "n": 5
  },
  "36_jalaladdin": {
@@ -8,16 +8,33 @@
   "removed": "по просьбе пользователя 03.12"
  },
  "37_baybars": {
-  "yt_replaced": "cSxMUJgYF_w"
+  "yt_replaced": "cSxMUJgYF_w",
+  "yt": "Rr3JnobcdDM",
+  "yt_at": "сразу",
+  "yt_c": true,
+  "ig": "18102614612553393",
+  "ig_c": true
  },
  "38_timurmalik": {
-  "yt_replaced": "5IiJ_uvPSnk"
+  "yt_replaced": "5IiJ_uvPSnk",
+  "yt": "H7oQ4QR9--o",
+  "yt_at": "2026-12-03T15:00:00Z"
  },
  "K01_mongol_knight": {
   "yt": "7zawXexpiSc",
   "yt_at": "2026-12-04T09:30:00Z"
  },
  "39_shirak": {
-  "yt_replaced": "TYN_HHABTW0"
+  "yt_replaced": "TYN_HHABTW0",
+  "yt": "NItmoP3YDbs",
+  "yt_at": "2026-12-04T11:30:00Z"
+ },
+ "40_kenesary": {
+  "yt": "A8rpP6ODV3A",
+  "yt_at": "2026-12-04T15:00:00Z"
+ },
+ "B07_kalka": {
+  "yt": "qEcYksWxGWk",
+  "yt_at": "2026-12-04T07:30:00Z"
  }
 }
