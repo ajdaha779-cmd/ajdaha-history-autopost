@@ -3,7 +3,7 @@
 import datetime, json, os, re
 EP = os.path.expanduser("~/Downloads/spira_like/episodes")
 START = datetime.date(2026, 12, 3)
-DAYS = [[None, "37_baybars", "38_timurmalik"], ["K01_mongol_knight", "39_shirak", "40_kenesary"],
+DAYS = [[None, "37_baybars", "38_timurmalik"], ["K01_mongol_knight", "39_shirak", "40_kenesary", "B07_kalka"],
         ["35_ablai", "B02_anyrakay", "L02_steppe_heroes"], ["32_kurmanjan", "W1_khutulun", "B01_talas"],
         ["31_ulugbek", "W2_mandukhai", "19_babur"], ["27_nadir", "W3_tamar", "B04_dandanaqan"],
         ["B05_geoktepe", "W4_turkan", "41_david"], ["42_ismail", "W5_suyumbike", "43_vardan"],
@@ -19,7 +19,8 @@ COUNTRY = {"36_jalaladdin": "UZ", "37_baybars": "KZ", "38_timurmalik": "TJ", "K0
            "19_babur": "UZ", "27_nadir": "AZ", "B04_dandanaqan": "TM", "B05_geoktepe": "TM", "41_david": "GE", "42_ismail": "AZ",
            "43_vardan": "AM", "20_shamil": "RU", "44_hadjimurat": "RU", "B06_sarikamish": "TR", "34_babek": "AZ", "26_saladin": "RU",
            "08_tomyris": "KZ", "29_gaugamela": "RU", "23_caesar_pirates": "RU", "25_spartacus": "RU", "28_joan": "RU", "B03_vorskla": "RU",
-           "21_janissary": "TR", "22_charles12": "RU", "24_ermak": "RU", "33_napoleon_egypt": "RU", "30_rasputin": "RU", "W1_khutulun": "KZ", "W2_mandukhai": "KZ", "W3_tamar": "GE", "W4_turkan": "UZ", "W5_suyumbike": "RU", "X1_treasure": "KZ", "X2_uzbek": "UZ", "X3_yam": "RU", "X4_paiza": "KZ", "X5_silkroad": "UZ", "X6_aral": "KZ", "L03_caucasus": "AZ", "L04_women": "RU"}
+           "21_janissary": "TR", "22_charles12": "RU", "24_ermak": "RU", "33_napoleon_egypt": "RU", "30_rasputin": "RU", "W1_khutulun": "KZ", "W2_mandukhai": "KZ", "W3_tamar": "GE", "W4_turkan": "UZ", "W5_suyumbike": "RU", "X1_treasure": "KZ", "X2_uzbek": "UZ", "X3_yam": "RU", "X4_paiza": "KZ", "X5_silkroad": "UZ", "X6_aral": "KZ", "L03_caucasus": "AZ", "L04_women": "RU", "B07_kalka": "RU"}
+OVERRIDE = {"B07_kalka": "10:30"}  # своё местное время для внеочередного ролика
 SKIP = set(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "already_posted.json"))))
 out = []
 for d, day in enumerate(DAYS):
@@ -29,7 +30,7 @@ for d, day in enumerate(DAYS):
         vids = [f for f in os.listdir(folder) if f.endswith("_v1.mp4")] if os.path.isdir(folder) else []
         if not vids or not os.path.exists(os.path.join(folder, "post.txt")):
             print("ещё не готов (место в расписании держу):", ep)
-            when = datetime.datetime.combine(START + datetime.timedelta(days=d), datetime.time.fromisoformat(SLOTS[s])) + datetime.timedelta(hours=4 - TZ[COUNTRY[ep]])
+            when = datetime.datetime.combine(START + datetime.timedelta(days=d), datetime.time.fromisoformat(OVERRIDE.get(ep, SLOTS[min(s, 2)]))) + datetime.timedelta(hours=4 - TZ[COUNTRY[ep]])
             out.append({"key": ep, "pending": True, "publish_baku": when.isoformat(), "country": COUNTRY[ep], "instagram": True, "asset": f"{ep}.mp4", "title": "", "description": "", "tags": [], "long": False})
             continue
         txt = open(os.path.join(folder, "post.txt")).read().strip()
@@ -38,7 +39,7 @@ for d, day in enumerate(DAYS):
         tags = re.findall(r"#(\w+)", body.splitlines()[-1])
         long = ep.startswith("L0")
         cc = COUNTRY[ep]
-        local = datetime.datetime.combine(START + datetime.timedelta(days=d), datetime.time.fromisoformat(SLOTS[s]))
+        local = datetime.datetime.combine(START + datetime.timedelta(days=d), datetime.time.fromisoformat(OVERRIDE.get(ep, SLOTS[min(s, 2)])))
         when = local + datetime.timedelta(hours=4 - TZ[cc])  # в бакинское время (UTC+4)
         out.append({"key": ep, "file": vids[0], "asset": f"{ep}.mp4", "publish_baku": when.isoformat(), "title": title, "description": body,
                     "tags": [t for t in tags if t != "shorts"], "country": cc, "local_time": local.strftime("%H:%M"), "long": long, "instagram": not long,
