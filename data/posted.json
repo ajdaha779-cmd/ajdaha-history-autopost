@@ -1,6 +1,6 @@
 {
  "_yt_quota": {
-  "day": "2026-12-04",
+  "day": "2026-12-05",
   "n": 5
  },
  "36_jalaladdin": {
@@ -54,7 +54,10 @@
  },
  "35_ablai": {
   "yt": "OKdj_9HhG0c",
-  "yt_at": "2026-12-05T07:30:00Z"
+  "yt_at": "2026-12-05T07:30:00Z",
+  "yt_c": true,
+  "ig": "18652429513007933",
+  "ig_c": true
  },
  "B02_anyrakay": {
   "yt": "nga8WjD0YE0",
@@ -72,11 +75,26 @@
   "yt": "_NXr4QCtnXI",
   "yt_at": "2026-12-06T11:30:00Z"
  },
- "B01_talas": {},
- "31_ulugbek": {},
- "W2_mandukhai": {},
- "19_babur": {},
- "27_nadir": {},
+ "B01_talas": {
+  "yt": "s4mV0ztahQA",
+  "yt_at": "2026-12-06T14:00:00Z"
+ },
+ "31_ulugbek": {
+  "yt": "r8nIgpCq050",
+  "yt_at": "2026-12-07T07:30:00Z"
+ },
+ "W2_mandukhai": {
+  "yt": "aIzDYemvcsA",
+  "yt_at": "2026-12-07T11:30:00Z"
+ },
+ "19_babur": {
+  "yt": "YU4t-2e7y4Y",
+  "yt_at": "2026-12-07T15:00:00Z"
+ },
+ "27_nadir": {
+  "yt": "nkWxKE9vaQ0",
+  "yt_at": "2026-12-08T08:30:00Z"
+ },
  "W3_tamar": {},
  "B04_dandanaqan": {},
  "B05_geoktepe": {},
