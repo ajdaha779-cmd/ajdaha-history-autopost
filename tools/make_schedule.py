@@ -5,7 +5,7 @@ EP = os.path.expanduser("~/Downloads/spira_like/episodes")
 START = datetime.date(2026, 12, 3)
 DAYS = [[None, "37_baybars", "38_timurmalik"], ["K01_mongol_knight", "39_shirak", "40_kenesary", "B07_kalka"],
         ["35_ablai", "B02_anyrakay", "L02_steppe_heroes"], ["32_kurmanjan", "W1_khutulun", "B01_talas"],
-        ["31_ulugbek", "W2_mandukhai", "19_babur"], ["27_nadir", "W3_tamar", "B04_dandanaqan"],
+        ["31_ulugbek", "W2_mandukhai", "19_babur"], ["27_nadir", "W3_tamar", "B04_dandanaqan", "L05_dzungar_wars"],
         ["B05_geoktepe", "W4_turkan", "41_david"], ["42_ismail", "W5_suyumbike", "43_vardan"],
         ["20_shamil", "44_hadjimurat", "B06_sarikamish"], ["34_babek", "26_saladin", "29_gaugamela"],
         ["23_caesar_pirates", "25_spartacus", "28_joan"], ["B03_vorskla", "21_janissary", "22_charles12"],
@@ -19,8 +19,8 @@ COUNTRY = {"36_jalaladdin": "UZ", "37_baybars": "KZ", "38_timurmalik": "TJ", "K0
            "19_babur": "UZ", "27_nadir": "AZ", "B04_dandanaqan": "TM", "B05_geoktepe": "TM", "41_david": "GE", "42_ismail": "AZ",
            "43_vardan": "AM", "20_shamil": "RU", "44_hadjimurat": "RU", "B06_sarikamish": "TR", "34_babek": "AZ", "26_saladin": "RU",
            "08_tomyris": "KZ", "29_gaugamela": "RU", "23_caesar_pirates": "RU", "25_spartacus": "RU", "28_joan": "RU", "B03_vorskla": "RU",
-           "21_janissary": "TR", "22_charles12": "RU", "24_ermak": "RU", "33_napoleon_egypt": "RU", "30_rasputin": "RU", "W1_khutulun": "KZ", "W2_mandukhai": "KZ", "W3_tamar": "GE", "W4_turkan": "UZ", "W5_suyumbike": "RU", "X1_treasure": "KZ", "X2_uzbek": "UZ", "X3_yam": "RU", "X4_paiza": "KZ", "X5_silkroad": "UZ", "X6_aral": "KZ", "L03_caucasus": "AZ", "L04_women": "RU", "B07_kalka": "RU"}
-OVERRIDE = {"B07_kalka": "10:30"}  # своё местное время для внеочередного ролика
+           "21_janissary": "TR", "22_charles12": "RU", "24_ermak": "RU", "33_napoleon_egypt": "RU", "30_rasputin": "RU", "W1_khutulun": "KZ", "W2_mandukhai": "KZ", "W3_tamar": "GE", "W4_turkan": "UZ", "W5_suyumbike": "RU", "X1_treasure": "KZ", "X2_uzbek": "UZ", "X3_yam": "RU", "X4_paiza": "KZ", "X5_silkroad": "UZ", "X6_aral": "KZ", "L03_caucasus": "AZ", "L04_women": "RU", "B07_kalka": "RU", "L05_dzungar_wars": "KZ"}
+OVERRIDE = {"B07_kalka": "10:30", "L05_dzungar_wars": "21:00"}  # своё местное время для внеочередного ролика
 SKIP = set(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "already_posted.json"))))
 out = []
 for d, day in enumerate(DAYS):
