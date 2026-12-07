@@ -9,8 +9,8 @@ DAYS = [[None, "37_baybars", "38_timurmalik"], ["K01_mongol_knight", "39_shirak"
         ["B05_geoktepe", "W4_turkan", "41_david"], ["42_ismail", "W5_suyumbike", "43_vardan"],
         ["20_shamil", "44_hadjimurat", "B06_sarikamish"], ["34_babek", "26_saladin", "29_gaugamela"],
         ["23_caesar_pirates", "25_spartacus", "28_joan"], ["B03_vorskla", "21_janissary", "22_charles12"],
-        ["24_ermak", "33_napoleon_egypt", "30_rasputin"],
-        ["X1_treasure", "X3_yam", "L03_caucasus"], ["X2_uzbek", "X4_paiza", "L04_women"], ["X5_silkroad", "X6_aral"]]
+        ["24_ermak", "33_napoleon_egypt", "30_rasputin", "L06_timur_vs_chinggis"],
+        ["X1_treasure", "X3_yam", "L03_caucasus"], ["X2_uzbek", "X4_paiza", "L04_women"], ["X5_silkroad", "X6_aral"], ["K02_batyr_samurai", "O1_composite_bow", "N1_yurt"], ["K03_mamluk_templar", "O2_lasso", "N2_rations"], ["K04_tumen_legion", "O3_sabre", "N3_kumys"], ["K05_janissary_strelets", "O4_whistling_arrow", "N4_pastures", "L07_kyrgyz"]]
 SLOTS = ["12:30", "16:30", "20:00"]  # по МЕСТНОМУ времени страны героя: обед и вечерний прайм-тайм
 # страна, на которую рассчитан ролик → смещение от UTC (Казахстан с 2024 — единый UTC+5)
 TZ = {"KZ": 5, "KG": 6, "UZ": 5, "TJ": 5, "TM": 5, "AZ": 4, "GE": 4, "AM": 4, "RU": 3, "TR": 3}
@@ -19,8 +19,8 @@ COUNTRY = {"36_jalaladdin": "UZ", "37_baybars": "KZ", "38_timurmalik": "TJ", "K0
            "19_babur": "UZ", "27_nadir": "AZ", "B04_dandanaqan": "TM", "B05_geoktepe": "TM", "41_david": "GE", "42_ismail": "AZ",
            "43_vardan": "AM", "20_shamil": "RU", "44_hadjimurat": "RU", "B06_sarikamish": "TR", "34_babek": "AZ", "26_saladin": "RU",
            "08_tomyris": "KZ", "29_gaugamela": "RU", "23_caesar_pirates": "RU", "25_spartacus": "RU", "28_joan": "RU", "B03_vorskla": "RU",
-           "21_janissary": "TR", "22_charles12": "RU", "24_ermak": "RU", "33_napoleon_egypt": "RU", "30_rasputin": "RU", "W1_khutulun": "KZ", "W2_mandukhai": "KZ", "W3_tamar": "GE", "W4_turkan": "UZ", "W5_suyumbike": "RU", "X1_treasure": "KZ", "X2_uzbek": "UZ", "X3_yam": "RU", "X4_paiza": "KZ", "X5_silkroad": "UZ", "X6_aral": "KZ", "L03_caucasus": "AZ", "L04_women": "RU", "B07_kalka": "RU", "L05_dzungar_wars": "KZ"}
-OVERRIDE = {"B07_kalka": "10:30", "L05_dzungar_wars": "21:00"}  # своё местное время для внеочередного ролика
+           "21_janissary": "TR", "22_charles12": "RU", "24_ermak": "RU", "33_napoleon_egypt": "RU", "30_rasputin": "RU", "W1_khutulun": "KZ", "W2_mandukhai": "KZ", "W3_tamar": "GE", "W4_turkan": "UZ", "W5_suyumbike": "RU", "X1_treasure": "KZ", "X2_uzbek": "UZ", "X3_yam": "RU", "X4_paiza": "KZ", "X5_silkroad": "UZ", "X6_aral": "KZ", "L03_caucasus": "AZ", "L04_women": "RU", "B07_kalka": "RU", "L05_dzungar_wars": "KZ", "L06_timur_vs_chinggis": "UZ", "L07_kyrgyz": "KG", "K02_batyr_samurai": "KZ", "O1_composite_bow": "KZ", "N1_yurt": "KZ", "K03_mamluk_templar": "KZ", "O2_lasso": "KG", "N2_rations": "KZ", "K04_tumen_legion": "RU", "O3_sabre": "UZ", "N3_kumys": "KG", "K05_janissary_strelets": "RU", "O4_whistling_arrow": "KZ", "N4_pastures": "KZ"}
+OVERRIDE = {"B07_kalka": "10:30", "L05_dzungar_wars": "21:00", "L06_timur_vs_chinggis": "21:00", "L07_kyrgyz": "21:00"}  # своё местное время для внеочередного ролика
 SKIP = set(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "already_posted.json"))))
 out = []
 for d, day in enumerate(DAYS):
