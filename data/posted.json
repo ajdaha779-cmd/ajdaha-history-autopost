@@ -1,6 +1,6 @@
 {
  "_yt_quota": {
-  "day": "2026-12-07",
+  "day": "2026-12-08",
   "n": 5
  },
  "36_jalaladdin": {
@@ -156,11 +156,26 @@
   "yt": "HZ1VobOF9FM",
   "yt_at": "2026-12-11T09:30:00Z"
  },
- "44_hadjimurat": {},
- "B06_sarikamish": {},
- "34_babek": {},
- "26_saladin": {},
- "29_gaugamela": {},
+ "44_hadjimurat": {
+  "yt": "Gs0qPiMrLDw",
+  "yt_at": "2026-12-11T13:30:00Z"
+ },
+ "B06_sarikamish": {
+  "yt": "64UNP7IP76A",
+  "yt_at": "2026-12-11T17:00:00Z"
+ },
+ "34_babek": {
+  "yt": "6RFx1fs4ZNw",
+  "yt_at": "2026-12-12T08:30:00Z"
+ },
+ "26_saladin": {
+  "yt": "vH1ldjTQC08",
+  "yt_at": "2026-12-12T13:30:00Z"
+ },
+ "29_gaugamela": {
+  "yt": "gUoP4BuOTNM",
+  "yt_at": "2026-12-12T17:00:00Z"
+ },
  "23_caesar_pirates": {},
  "25_spartacus": {},
  "28_joan": {},
