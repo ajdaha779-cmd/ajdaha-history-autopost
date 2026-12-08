@@ -20,7 +20,7 @@ COUNTRY = {"36_jalaladdin": "UZ", "37_baybars": "KZ", "38_timurmalik": "TJ", "K0
            "43_vardan": "AM", "20_shamil": "RU", "44_hadjimurat": "RU", "B06_sarikamish": "TR", "34_babek": "AZ", "26_saladin": "RU",
            "08_tomyris": "KZ", "29_gaugamela": "RU", "23_caesar_pirates": "RU", "25_spartacus": "RU", "28_joan": "RU", "B03_vorskla": "RU",
            "21_janissary": "TR", "22_charles12": "RU", "24_ermak": "RU", "33_napoleon_egypt": "RU", "30_rasputin": "RU", "W1_khutulun": "KZ", "W2_mandukhai": "KZ", "W3_tamar": "GE", "W4_turkan": "UZ", "W5_suyumbike": "RU", "X1_treasure": "KZ", "X2_uzbek": "UZ", "X3_yam": "RU", "X4_paiza": "KZ", "X5_silkroad": "UZ", "X6_aral": "KZ", "L03_caucasus": "AZ", "L04_women": "RU", "B07_kalka": "RU", "L05_dzungar_wars": "KZ", "L06_timur_vs_chinggis": "UZ", "L07_kyrgyz": "KG", "K02_batyr_samurai": "KZ", "O1_composite_bow": "KZ", "N1_yurt": "KZ", "K03_mamluk_templar": "KZ", "O2_lasso": "KG", "N2_rations": "KZ", "K04_tumen_legion": "RU", "O3_sabre": "UZ", "N3_kumys": "KG", "K05_janissary_strelets": "RU", "O4_whistling_arrow": "KZ", "N4_pastures": "KZ"}
-OVERRIDE = {"B07_kalka": "10:30", "L05_dzungar_wars": "21:00", "L06_timur_vs_chinggis": "21:00", "L07_kyrgyz": "21:00"}  # своё местное время для внеочередного ролика
+OVERRIDE = {"B07_kalka": "10:30", "L05_dzungar_wars": "21:00", "L06_timur_vs_chinggis": "21:00", "L07_kyrgyz": "22:00"}  # своё местное время для внеочередного ролика
 SKIP = set(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "already_posted.json"))))
 out = []
 for d, day in enumerate(DAYS):
