@@ -318,24 +318,44 @@
  },
  {
   "key": "EN_E05_viking_mongol",
-  "pending": true,
-  "publish_baku": "2026-12-18T21:00:00",
-  "instagram": false,
+  "file": "viking_mongol_en_v1.mp4",
   "asset": "EN_E05_viking_mongol.mp4",
-  "title": "",
-  "description": "",
-  "tags": [],
-  "long": false
+  "publish_baku": "2026-12-18T21:00:00",
+  "title": "Viking vs Mongol — who would win? #shorts",
+  "description": "An axe-and-shield raider with a longship against a horse archer with a composite bow and spare horses. Round 1 — open steppe. Round 2 — on the water. Then what really happened when the descendants of Viking princes met the Mongols at the Kalka River in 1223. At the end — a fact check on horned helmets ⚔️🐎⛵\n\nSources: Giovanni da Pian del Carpine, \"History of the Mongols\"; the Novgorod First Chronicle; Britannica; J. Graham-Campbell, \"The Viking World\".\n\nWhat if the Mongols had tried to invade Scandinavia? Tell me in the comments 👇 I'm reading everything.\n\n#history #whowouldwin #vikings #mongols #genghiskhan #medievalhistory #historyfacts #shorts",
+  "tags": [
+   "history",
+   "whowouldwin",
+   "vikings",
+   "mongols",
+   "genghiskhan",
+   "medievalhistory",
+   "historyfacts"
+  ],
+  "local_time": "12:00 NY",
+  "long": false,
+  "instagram": false,
+  "size_mb": 17.7
  },
  {
   "key": "EN_E06_yamaguchi",
-  "pending": true,
-  "publish_baku": "2026-12-19T04:00:00",
-  "instagram": false,
+  "file": "yamaguchi_en_v1.mp4",
   "asset": "EN_E06_yamaguchi.mp4",
-  "title": "",
-  "description": "",
-  "tags": [],
-  "long": false
+  "publish_baku": "2026-12-19T04:00:00",
+  "title": "He survived Hiroshima. Then he went home to Nagasaki. #shorts",
+  "description": "August 1945. Engineer Tsutomu Yamaguchi is leaving Hiroshima after a business trip — but turns back for his forgotten personal seal. At 8:15 the first atomic bomb explodes 3 km away. Burned and half-deaf, he goes home to Nagasaki… and three days later, while his boss calls his story crazy, the second bomb goes off. At the end — a fact check: was he really the only one? 🕊️\n\nSources: NPR (2010); NBC News (2009); The Japan Times (2006); reporting in The Telegraph, The Guardian and The Times.\n\nWhat if he hadn't gone back for that seal? Tell me in the comments 👇 I'm reading everything.\n\n#history #ww2 #hiroshima #nagasaki #japan #survivor #historyfacts #shorts",
+  "tags": [
+   "history",
+   "ww2",
+   "hiroshima",
+   "nagasaki",
+   "japan",
+   "survivor",
+   "historyfacts"
+  ],
+  "local_time": "19:00 NY",
+  "long": false,
+  "instagram": false,
+  "size_mb": 10.0
  }
 ]
