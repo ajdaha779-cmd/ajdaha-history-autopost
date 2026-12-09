@@ -29,6 +29,13 @@ SERIES = {"37_baybars": ("Герои Великой степи", 1, 4, "Тиму
           "W1_khutulun": ("Женщины-правительницы", 1, 5, "Мандухай-хатун"), "W2_mandukhai": ("Женщины-правительницы", 2, 5, "Царица Тамара"),
           "W3_tamar": ("Женщины-правительницы", 3, 5, "Туркан-хатун"), "W4_turkan": ("Женщины-правительницы", 4, 5, "Сююмбике"),
           "W5_suyumbike": ("Женщины-правительницы", 5, 5, None)}
+# английский канал (@ajdahahistoryen): своё расписание и состояние, без Instagram; запускается с CHANNEL=en
+if os.environ.get("CHANNEL") == "en":
+    SCHED = os.path.join(BASE, "schedule_en.json")
+    POSTED = os.path.join(BASE, "data", "posted_en.json")
+    COMMENTS = os.path.join(BASE, "comments_en.json")
+    SERIES = {}
+    YT_PER_DAY = 2  # проект Google общий с основным каналом — английскому скромный темп
 
 
 def series_line(key):

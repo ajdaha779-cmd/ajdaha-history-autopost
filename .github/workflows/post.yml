@@ -25,7 +25,16 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: python post.py
+      - name: post EN
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CHANNEL: en
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_EN_REFRESH_TOKEN }}
+        run: python post.py
       - name: save state
         run: |
           git config user.name "autopost"; git config user.email "autopost@users.noreply.github.com"
-          git add data/posted.json && git commit -m "state $(date -u +%FT%H:%M)" && (git push || (git pull --rebase -q -X theirs origin main && git push)) || true
+          git add data/posted.json data/posted_en.json && git commit -m "state $(date -u +%FT%H:%M)" && (git push || (git pull --rebase -q -X theirs origin main && git push)) || true

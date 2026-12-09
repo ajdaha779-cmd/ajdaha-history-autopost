@@ -1,3 +1,4 @@
 videos/
 data/youtube_oauth.json
 __pycache__/
+data/youtube_oauth_en.json
