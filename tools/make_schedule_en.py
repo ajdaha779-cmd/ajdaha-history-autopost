@@ -4,7 +4,7 @@
 import datetime, json, os, re
 EP = os.path.expanduser("~/Downloads/spira_like/episodes_en")
 START = datetime.date(2026, 12, 10)
-ORDER = ["35_ablai"]  # дописывать по мере готовности; по 2 в день
+ORDER = ["35_ablai", "K01_mongol_knight", "37_baybars", "B07_kalka", "19_babur", "39_shirak", "31_ulugbek", "B01_talas", "32_kurmanjan", "40_kenesary", "B02_anyrakay"]  # по 2 в день
 SLOTS = ["12:00", "19:00"]
 NY = -5
 out = []

@@ -20,5 +20,115 @@
   "long": false,
   "instagram": false,
   "size_mb": 16.0
+ },
+ {
+  "key": "EN_K01_mongol_knight",
+  "pending": true,
+  "publish_baku": "2026-12-11T04:00:00",
+  "instagram": false,
+  "asset": "EN_K01_mongol_knight.mp4",
+  "title": "",
+  "description": "",
+  "tags": [],
+  "long": false
+ },
+ {
+  "key": "EN_37_baybars",
+  "pending": true,
+  "publish_baku": "2026-12-11T21:00:00",
+  "instagram": false,
+  "asset": "EN_37_baybars.mp4",
+  "title": "",
+  "description": "",
+  "tags": [],
+  "long": false
+ },
+ {
+  "key": "EN_B07_kalka",
+  "pending": true,
+  "publish_baku": "2026-12-12T04:00:00",
+  "instagram": false,
+  "asset": "EN_B07_kalka.mp4",
+  "title": "",
+  "description": "",
+  "tags": [],
+  "long": false
+ },
+ {
+  "key": "EN_19_babur",
+  "pending": true,
+  "publish_baku": "2026-12-12T21:00:00",
+  "instagram": false,
+  "asset": "EN_19_babur.mp4",
+  "title": "",
+  "description": "",
+  "tags": [],
+  "long": false
+ },
+ {
+  "key": "EN_39_shirak",
+  "pending": true,
+  "publish_baku": "2026-12-13T04:00:00",
+  "instagram": false,
+  "asset": "EN_39_shirak.mp4",
+  "title": "",
+  "description": "",
+  "tags": [],
+  "long": false
+ },
+ {
+  "key": "EN_31_ulugbek",
+  "pending": true,
+  "publish_baku": "2026-12-13T21:00:00",
+  "instagram": false,
+  "asset": "EN_31_ulugbek.mp4",
+  "title": "",
+  "description": "",
+  "tags": [],
+  "long": false
+ },
+ {
+  "key": "EN_B01_talas",
+  "pending": true,
+  "publish_baku": "2026-12-14T04:00:00",
+  "instagram": false,
+  "asset": "EN_B01_talas.mp4",
+  "title": "",
+  "description": "",
+  "tags": [],
+  "long": false
+ },
+ {
+  "key": "EN_32_kurmanjan",
+  "pending": true,
+  "publish_baku": "2026-12-14T21:00:00",
+  "instagram": false,
+  "asset": "EN_32_kurmanjan.mp4",
+  "title": "",
+  "description": "",
+  "tags": [],
+  "long": false
+ },
+ {
+  "key": "EN_40_kenesary",
+  "pending": true,
+  "publish_baku": "2026-12-15T04:00:00",
+  "instagram": false,
+  "asset": "EN_40_kenesary.mp4",
+  "title": "",
+  "description": "",
+  "tags": [],
+  "long": false
+ },
+ {
+  "key": "EN_B02_anyrakay",
+  "pending": true,
+  "publish_baku": "2026-12-15T21:00:00",
+  "instagram": false,
+  "asset": "EN_B02_anyrakay.mp4",
+  "title": "",
+  "description": "",
+  "tags": [],
+  "long": false
  }
 ]
