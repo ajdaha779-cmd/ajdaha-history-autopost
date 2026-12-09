@@ -2,13 +2,5 @@
  "_yt_quota": {
   "day": "2026-12-09",
   "n": 1
- },
- "EN_35_ablai": {
-  "old_yt": "6Z94jPcXJT0",
-  "yt_err": "пауза: ждёт переозвученную версию"
- },
- "EN_B02_anyrakay": {
-  "yt_try": 3,
-  "yt_err": "Command '['gh', 'release', 'download', 'videos', '-p', 'EN_B02_anyrakay.mp4', '-D', '/home/runner/work/ajdaha-history-autopost/ajdaha-history-autopost/videos', '--clobber']' returned non-zero exit status 1."
  }
 }
