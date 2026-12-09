@@ -8,7 +8,12 @@ ORDER = ["35_ablai", "K01_mongol_knight", "37_baybars", "B07_kalka", "19_babur",
          None,  # 15.12 19:00 — пусто: свои EN-ролики по плану с 16.12
          "E01_christmas_truce", "E02_legion_samurai",
          "E03_operation_mincemeat", "E04_dancing_plague",
-         "E05_viking_mongol", "E06_yamaguchi"]  # по 2 в день; None = пропуск слота
+         "E05_viking_mongol", "E06_yamaguchi",
+         "E07_dyatlov_pass", "E08_aztec_conquistador",
+         "E09_voynich", "E10_knight_samurai",
+         "E11_simo_hayha", "E12_db_cooper",
+         "E13_tunguska", "E14_gladiator_ninja",
+         "E15_ching_shih"]  # по 2 в день; None = пропуск слота
 SLOTS = ["12:00", "19:00"]
 NY = -5
 out = []
