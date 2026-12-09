@@ -122,13 +122,23 @@
  },
  {
   "key": "EN_B02_anyrakay",
-  "pending": true,
-  "publish_baku": "2026-12-15T21:00:00",
-  "instagram": false,
+  "file": "anyrakay_en_v1.mp4",
   "asset": "EN_B02_anyrakay.mp4",
-  "title": "",
-  "description": "",
-  "tags": [],
-  "long": false
+  "publish_baku": "2026-12-15T21:00:00",
+  "title": "The day three rival hordes united to crush an empire #shorts",
+  "description": "A battle in 60 seconds. 1729, the Years of Great Disaster: for the first time the three Kazakh zhuzes ride out as one army under Khan Abulkhair. In the foothills of Anyrakay the Dzungars break and run. But right after the victory, the khans start fighting each other… Fact check at the end 🐎\n\nSources are shown in the video.\n\nWhat if the khans hadn't quarrelled? Tell me in the comments 👇 I'm reading everything.\n\n#history #kazakhstan #dzungars #battle #nomads #centralasia #historyfacts #shorts",
+  "tags": [
+   "history",
+   "kazakhstan",
+   "dzungars",
+   "battle",
+   "nomads",
+   "centralasia",
+   "historyfacts"
+  ],
+  "local_time": "12:00 NY",
+  "long": false,
+  "instagram": false,
+  "size_mb": 22.9
  }
 ]
