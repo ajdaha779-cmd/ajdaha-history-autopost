@@ -273,5 +273,69 @@
   "long": false,
   "instagram": false,
   "size_mb": 14.2
+ },
+ {
+  "key": "EN_E03_operation_mincemeat",
+  "file": "operation_mincemeat_en_v1.mp4",
+  "asset": "EN_E03_operation_mincemeat.mp4",
+  "publish_baku": "2026-12-17T21:00:00",
+  "title": "The dead man who lied to Hitler — Operation Mincemeat #shorts",
+  "description": "1943. The Allies need Germany to look anywhere but Sicily. So British intelligence takes the body of a homeless Welshman, turns him into \"Major William Martin\", fills his pockets with love letters and an overdraft notice, chains fake secret plans to his coat — and lets the sea carry him to Spain. At the end — a fact check: who he really was 🕵️‍♂️🌊\n\nSources: E. Montagu, \"The Man Who Never Was\"; B. Macintyre, \"Operation Mincemeat\"; Imperial War Museum; M. Howard, \"Strategic Deception in the Second World War\".\n\nWhat if the Spanish had handed the briefcase back unopened? Tell me in the comments 👇 I'm reading everything.\n\n#history #ww2 #operationmincemeat #spy #worldwar2 #sicily #historyfacts #shorts",
+  "tags": [
+   "history",
+   "ww2",
+   "operationmincemeat",
+   "spy",
+   "worldwar2",
+   "sicily",
+   "historyfacts"
+  ],
+  "local_time": "12:00 NY",
+  "long": false,
+  "instagram": false,
+  "size_mb": 19.5
+ },
+ {
+  "key": "EN_E04_dancing_plague",
+  "file": "dancing_plague_en_v1.mp4",
+  "asset": "EN_E04_dancing_plague.mp4",
+  "publish_baku": "2026-12-18T04:00:00",
+  "title": "In 1518 a whole city couldn't stop dancing #shorts",
+  "description": "Strasbourg, July 1518. One woman starts dancing in the street — and can't stop. Within days dozens join her, within a month a chronicle counts four hundred. The doctors' cure? More dancing: guild halls turned into dance floors and musicians paid to play. It went horribly wrong. At the end — a fact check on the famous \"fifteen deaths a day\" 💃🕯️\n\nSources: chronicles of Daniel Specklin and the Imlin family; Sebastian Brant's Annales; H. C. E. Midelfort, \"A History of Madness in Sixteenth-Century Germany\"; J. Waller, \"A Time to Dance, a Time to Die\".\n\nWhat if Strasbourg had simply ignored the dancers? Tell me in the comments 👇 I'm reading everything.\n\n#history #dancingplague #strasbourg #1518 #mystery #medievalhistory #historyfacts #shorts",
+  "tags": [
+   "history",
+   "dancingplague",
+   "strasbourg",
+   "1518",
+   "mystery",
+   "medievalhistory",
+   "historyfacts"
+  ],
+  "local_time": "19:00 NY",
+  "long": false,
+  "instagram": false,
+  "size_mb": 31.9
+ },
+ {
+  "key": "EN_E05_viking_mongol",
+  "pending": true,
+  "publish_baku": "2026-12-18T21:00:00",
+  "instagram": false,
+  "asset": "EN_E05_viking_mongol.mp4",
+  "title": "",
+  "description": "",
+  "tags": [],
+  "long": false
+ },
+ {
+  "key": "EN_E06_yamaguchi",
+  "pending": true,
+  "publish_baku": "2026-12-19T04:00:00",
+  "instagram": false,
+  "asset": "EN_E06_yamaguchi.mp4",
+  "title": "",
+  "description": "",
+  "tags": [],
+  "long": false
  }
 ]
