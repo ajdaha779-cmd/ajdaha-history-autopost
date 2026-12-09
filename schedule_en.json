@@ -423,14 +423,24 @@
  },
  {
   "key": "EN_E10_knight_samurai",
-  "pending": true,
-  "publish_baku": "2026-12-21T04:00:00",
-  "instagram": false,
+  "file": "knight_samurai_en_v1.mp4",
   "asset": "EN_E10_knight_samurai.mp4",
-  "title": "",
-  "description": "",
-  "tags": [],
-  "long": false
+  "publish_baku": "2026-12-21T04:00:00",
+  "title": "Knight vs Samurai — who would win? #shorts",
+  "description": "Full plate harness, lance and poleaxe against lacquered armour, bow, spear and katana. Round 1 — at range. Round 2 — close quarters, where both men turn out to know the same dirty trick. Then the closest they ever came to meeting: the Philippines, 1582. At the end — a fact check on the \"knights couldn't get up\" myth ⚔️🏯\n\nSources: T. Capwell, \"Armour of the English Knight\"; S. Turnbull, \"Samurai\"; T. Conlan, \"State of War\"; Askew et al., Proc. R. Soc. B (2011); Spanish letters on the 1582 Cagayan battles.\n\nWhat if they fought on horseback, lance against bow? Tell me in the comments 👇 I'm reading everything.\n\n#history #whowouldwin #knight #samurai #medieval #japan #historyfacts #shorts",
+  "tags": [
+   "history",
+   "whowouldwin",
+   "knight",
+   "samurai",
+   "medieval",
+   "japan",
+   "historyfacts"
+  ],
+  "local_time": "19:00 NY",
+  "long": false,
+  "instagram": false,
+  "size_mb": 9.6
  },
  {
   "key": "EN_E11_simo_hayha",
