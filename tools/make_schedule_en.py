@@ -4,11 +4,14 @@
 import datetime, json, os, re
 EP = os.path.expanduser("~/Downloads/spira_like/episodes_en")
 START = datetime.date(2026, 12, 10)
-ORDER = ["35_ablai", "K01_mongol_knight", "37_baybars", "B07_kalka", "19_babur", "39_shirak", "31_ulugbek", "B01_talas", "32_kurmanjan", "40_kenesary", "B02_anyrakay"]  # по 2 в день
+ORDER = ["35_ablai", "K01_mongol_knight", "37_baybars", "B07_kalka", "19_babur", "39_shirak", "31_ulugbek", "B01_talas", "32_kurmanjan", "40_kenesary", "B02_anyrakay",
+         None,  # 15.12 19:00 — пусто: свои EN-ролики по плану с 16.12
+         "E01_christmas_truce", "E02_legion_samurai"]  # по 2 в день; None = пропуск слота
 SLOTS = ["12:00", "19:00"]
 NY = -5
 out = []
 for n, ep in enumerate(ORDER):
+    if ep is None: continue
     folder = os.path.join(EP, ep)
     vids = [f for f in os.listdir(folder) if f.endswith("_en_v1.mp4")] if os.path.isdir(folder) else []
     local = datetime.datetime.combine(START + datetime.timedelta(days=n // 2), datetime.time.fromisoformat(SLOTS[n % 2]))

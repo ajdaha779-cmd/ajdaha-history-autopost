@@ -233,24 +233,45 @@
  },
  {
   "key": "EN_E01_christmas_truce",
-  "pending": true,
-  "publish_baku": "2026-12-16T21:00:00",
-  "instagram": false,
+  "file": "christmas_truce_en_v1.mp4",
   "asset": "EN_E01_christmas_truce.mp4",
-  "title": "",
-  "description": "",
-  "tags": [],
-  "long": false
+  "publish_baku": "2026-12-16T21:00:00",
+  "title": "Christmas 1914: enemies stopped the war — and played football #shorts",
+  "description": "Christmas Eve, 1914. Five months into the bloodiest war the world had seen, German soldiers put candlelit Christmas trees on their trenches. The British sang back. By morning, men from both sides were shaking hands in no man's land — and in some places kicking a ball around. At the end — a fact check: what's documented and what's myth 🎄⚽\n\nSources: The Times, 1 January 1915 (RAMC major's letter); records of the 133rd Saxon Regiment; M. Brown & S. Seaton, \"Christmas Truce\"; S. Weintraub, \"Silent Night\"; Imperial War Museum.\n\nWhat if the soldiers had simply refused to start shooting again? Tell me in the comments 👇 I'm reading everything.\n\n#history #ww1 #christmastruce #worldwar1 #1914 #christmas #historyfacts #shorts",
+  "tags": [
+   "history",
+   "ww1",
+   "christmastruce",
+   "worldwar1",
+   "1914",
+   "christmas",
+   "historyfacts"
+  ],
+  "local_time": "12:00 NY",
+  "long": false,
+  "instagram": false,
+  "size_mb": 10.5
  },
  {
   "key": "EN_E02_legion_samurai",
-  "pending": true,
-  "publish_baku": "2026-12-17T04:00:00",
-  "instagram": false,
+  "file": "legion_samurai_en_v1.mp4",
   "asset": "EN_E02_legion_samurai.mp4",
-  "title": "",
-  "description": "",
-  "tags": [],
-  "long": false
+  "publish_baku": "2026-12-17T04:00:00",
+  "title": "Roman Legion vs Samurai — who would win? #shorts",
+  "description": "A legionary with shield, javelins and gladius against a samurai with bow, spear and katana. Round 1 — one on one. Round 2 — army against army. Then what really happened when Rome met pike walls (Pydna, 168 BC) and horse archers (Carrhae, 53 BC). At the end — a fact check: how samurai actually got wounded ⚔️🏯\n\nSources: Plutarch, Lives of Aemilius Paullus and Crassus; Livy, book 44; T. Conlan, \"State of War\"; Suzuki Masaya's count of Sengoku-era wound records; A. Goldsworthy, \"The Complete Roman Army\".\n\nWhat if the samurai gets his guns back? Tell me in the comments 👇 I'm reading everything.\n\n#history #whowouldwin #romanlegion #samurai #rome #japan #ancientrome #historyfacts #shorts",
+  "tags": [
+   "history",
+   "whowouldwin",
+   "romanlegion",
+   "samurai",
+   "rome",
+   "japan",
+   "ancientrome",
+   "historyfacts"
+  ],
+  "local_time": "19:00 NY",
+  "long": false,
+  "instagram": false,
+  "size_mb": 14.2
  }
 ]
