@@ -1,6 +1,6 @@
 {
  "_yt_quota": {
-  "day": "2026-12-09",
+  "day": "2026-12-10",
   "n": 5
  },
  "36_jalaladdin": {
@@ -215,10 +215,22 @@
   "yt": "41jHXJPAX0E",
   "yt_at": "2026-12-14T13:30:00Z"
  },
- "22_charles12": {},
- "24_ermak": {},
- "33_napoleon_egypt": {},
- "30_rasputin": {},
+ "22_charles12": {
+  "yt": "86HBeo8OqFc",
+  "yt_at": "2026-12-14T17:00:00Z"
+ },
+ "24_ermak": {
+  "yt": "hS95D2kINuE",
+  "yt_at": "2026-12-15T09:30:00Z"
+ },
+ "33_napoleon_egypt": {
+  "yt": "kRS1kWGSn70",
+  "yt_at": "2026-12-15T13:30:00Z"
+ },
+ "30_rasputin": {
+  "yt": "HF8Vvuo4wLw",
+  "yt_at": "2026-12-15T17:00:00Z"
+ },
  "X1_treasure": {},
  "X3_yam": {},
  "L03_caucasus": {},
@@ -233,5 +245,9 @@
   "yt_at": "2026-12-08T16:00:00Z",
   "yt_c_try": 1,
   "yt_c": true
+ },
+ "L06_timur_vs_chinggis": {
+  "yt": "IO8c2IfgrXM",
+  "yt_at": "2026-12-15T16:00:00Z"
  }
 }
