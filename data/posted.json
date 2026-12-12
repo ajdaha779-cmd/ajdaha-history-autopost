@@ -1,6 +1,6 @@
 {
  "_yt_quota": {
-  "day": "2026-12-11",
+  "day": "2026-12-12",
   "n": 5
  },
  "36_jalaladdin": {
@@ -273,9 +273,18 @@
   "yt": "s7fvIqQlWdg",
   "yt_at": "2026-12-17T11:30:00Z"
  },
- "L04_women": {},
- "X5_silkroad": {},
- "X6_aral": {},
+ "L04_women": {
+  "yt": "9Eud5bZ3FKk",
+  "yt_at": "2026-12-17T17:00:00Z"
+ },
+ "X5_silkroad": {
+  "yt": "FjI48xvW9Xo",
+  "yt_at": "2026-12-18T07:30:00Z"
+ },
+ "X6_aral": {
+  "yt": "pm3-eE77_Qc",
+  "yt_at": "2026-12-18T11:30:00Z"
+ },
  "_l02_links": true,
  "L05_dzungar_wars": {
   "yt": "pzX50fxy_NA",
@@ -286,5 +295,13 @@
  "L06_timur_vs_chinggis": {
   "yt": "IO8c2IfgrXM",
   "yt_at": "2026-12-15T16:00:00Z"
+ },
+ "K02_batyr_samurai": {
+  "yt": "7Wiw6y0ApfQ",
+  "yt_at": "2026-12-19T07:30:00Z"
+ },
+ "O1_composite_bow": {
+  "yt": "NTsUnMG9eDg",
+  "yt_at": "2026-12-19T11:30:00Z"
  }
 }
