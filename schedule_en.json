@@ -528,13 +528,23 @@
  },
  {
   "key": "EN_E15_ching_shih",
-  "pending": true,
-  "publish_baku": "2026-12-23T21:00:00",
-  "instagram": false,
+  "file": "ching_shih_en_v1.mp4",
   "asset": "EN_E15_ching_shih.mp4",
-  "title": "",
-  "description": "",
-  "tags": [],
-  "long": false
+  "publish_baku": "2026-12-23T21:00:00",
+  "title": "The pirate queen who beat an empire — and retired rich #shorts",
+  "description": "South China, 1801. Shi Yang marries a pirate boss — reportedly for half of everything. When he dies in 1807, she takes over the Red Flag Fleet, wipes out imperial squadrons, outlasts Portuguese warships, then walks into Canton and negotiates her own pardon. She died of old age. At the end — a fact check on the brothel story and the famous pirate code 🏴‍☠️⚓\n\nSources: D. H. Murray, \"Pirates of the South China Coast, 1790–1810\"; Yuan Yonglun, \"Jing hai fen ji\" (1830); D. H. Murray, \"Cheng I Sao in Fact and Fiction\".\n\nWhat if the empire had refused the deal? Tell me in the comments 👇 I'm reading everything.\n\n#history #pirates #chingshih #china #pirateQueen #womeninhistory #historyfacts #shorts",
+  "tags": [
+   "history",
+   "pirates",
+   "chingshih",
+   "china",
+   "pirateQueen",
+   "womeninhistory",
+   "historyfacts"
+  ],
+  "local_time": "12:00 NY",
+  "long": false,
+  "instagram": false,
+  "size_mb": 32.0
  }
 ]
