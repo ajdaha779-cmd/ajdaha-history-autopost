@@ -9,7 +9,7 @@ import certifi
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(BASE, "data", "youtube_oauth_en.json")
-SCOPES = "https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.force-ssl"
+SCOPES = "https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/yt-analytics.readonly"
 SSL = ssl.create_default_context(cafile=certifi.where())
 
 
@@ -60,14 +60,16 @@ def main():
     tok = json.load(urllib.request.urlopen("https://oauth2.googleapis.com/token", body, context=SSL))
     if "refresh_token" not in tok:
         sys.exit("Google не выдал долгий ключ. Запусти ещё раз.")
-    old = os.umask(0o077)
-    json.dump({"client_id": cid, "client_secret": csec, "refresh_token": tok["refresh_token"]}, open(OUT, "w"))
-    os.umask(old)
-    # какой канал подключили — для проверки
+    # какой канал подключили — проверка ДО сохранения, чтобы не перезаписать ключ чужим каналом
     req = urllib.request.Request("https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true",
                                  headers={"Authorization": f"Bearer {tok['access_token']}"})
     ch = json.load(urllib.request.urlopen(req, context=SSL)).get("items", [{}])[0].get("snippet", {})
     print(f"Подключён канал: {ch.get('title')} ({ch.get('customUrl')})")
+    if ch.get("title") != "AjdahaHistoryEN":
+        sys.exit("Это НЕ английский канал AjdahaHistoryEN — ничего не сохранено. Запусти ещё раз и выбери английский канал.")
+    old = os.umask(0o077)
+    json.dump({"client_id": cid, "client_secret": csec, "refresh_token": tok["refresh_token"]}, open(OUT, "w"))
+    os.umask(old)
     gh = "gh"
     for name, val in (("YT_EN_REFRESH_TOKEN", tok["refresh_token"]),):
         subprocess.run([gh, "secret", "set", name], input=val.encode(), check=True, cwd=BASE)
