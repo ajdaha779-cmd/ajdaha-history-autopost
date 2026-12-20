@@ -1,7 +1,7 @@
 {
  "_yt_quota": {
   "day": "2026-12-20",
-  "n": 0
+  "n": 2
  },
  "EN_35_ablai": {
   "yt": "AWgBdt4V5hQ",
@@ -98,5 +98,13 @@
  "EN_E12_db_cooper": {
   "yt_err": "HOLD: перерендер без мата 20.12, снять после замены ассета",
   "old_yt": "ZuP7sBvTSQo"
+ },
+ "EN_E09_voynich": {
+  "yt": "MTGivd-xBWw",
+  "yt_at": "2026-12-20T17:00:00Z"
+ },
+ "EN_E10_knight_samurai": {
+  "yt": "YKJ3QWabuso",
+  "yt_at": "2026-12-21T00:00:00Z"
  }
 }
