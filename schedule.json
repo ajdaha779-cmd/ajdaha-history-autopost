@@ -1756,6 +1756,65 @@
   "size_mb": 15.4
  },
  {
+  "key": "49_kashgari",
+  "file": "kashgari_v1.mp4",
+  "asset": "49_kashgari.mp4",
+  "publish_baku": "2026-12-26T14:30:00",
+  "title": "Центр мира — в Кыргызстане: карта Махмуда Кашгари #shorts",
+  "description": "950 лет назад тюрок из Барсхана у Иссык-Куля нарисовал круглую карту мира — и поставил в её центр Баласагун, город у нынешнего Токмока. Махмуд Кашгари написал в Багдаде «Диван лугат ат-тюрк» — первый большой словарь тюркских наречий. Единственная его копия нашлась в Стамбуле в XX веке. В конце — проверка фактов 📜🗺️\n\nИсточники — в ролике.\n\nА какое древнее тюркское слово знаете вы? Пишите 👇\n\n#история #махмудкашгари #кыргызстан #баласагун #тюрки #диванлугаттюрк #history #kyrgyzstan",
+  "tags": [
+   "история",
+   "махмудкашгари",
+   "кыргызстан",
+   "баласагун",
+   "тюрки",
+   "диванлугаттюрк",
+   "history",
+   "kyrgyzstan"
+  ],
+  "country": "KG",
+  "local_time": "16:30",
+  "long": false,
+  "instagram": true,
+  "size_mb": 15.4
+ },
+ {
+  "key": "50_kultegin",
+  "pending": true,
+  "publish_baku": "2026-12-27T11:30:00",
+  "country": "KZ",
+  "instagram": true,
+  "asset": "50_kultegin.mp4",
+  "title": "",
+  "description": "",
+  "tags": [],
+  "long": false
+ },
+ {
+  "key": "51_farabi",
+  "pending": true,
+  "publish_baku": "2026-12-27T15:30:00",
+  "country": "KZ",
+  "instagram": true,
+  "asset": "51_farabi.mp4",
+  "title": "",
+  "description": "",
+  "tags": [],
+  "long": false
+ },
+ {
+  "key": "B11_bulanty",
+  "pending": true,
+  "publish_baku": "2026-12-28T11:30:00",
+  "country": "KZ",
+  "instagram": true,
+  "asset": "B11_bulanty.mp4",
+  "title": "",
+  "description": "",
+  "tags": [],
+  "long": false
+ },
+ {
   "key": "L08_subedei",
   "pending": true,
   "publish_baku": "2026-12-29T20:00:00",
