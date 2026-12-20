@@ -92,19 +92,19 @@
   "yt_at": "2026-12-20T00:00:00Z"
  },
  "EN_E09_voynich": {
-  "yt": "H968q2oMeAU",
-  "yt_at": "2026-12-20T17:00:00Z"
+  "yt_err": "HOLD: перерендер без мата 20.12, снять после замены ассета",
+  "old_yt": "H968q2oMeAU"
  },
  "EN_E10_knight_samurai": {
-  "yt": "uTfj4o3T5aw",
-  "yt_at": "2026-12-21T00:00:00Z"
+  "yt_err": "HOLD: перерендер без мата 20.12, снять после замены ассета",
+  "old_yt": "uTfj4o3T5aw"
  },
  "EN_E11_simo_hayha": {
-  "yt": "aXgFEuonI6w",
-  "yt_at": "2026-12-21T17:00:00Z"
+  "yt_err": "HOLD: перерендер без мата 20.12, снять после замены ассета",
+  "old_yt": "aXgFEuonI6w"
  },
  "EN_E12_db_cooper": {
-  "yt": "ZuP7sBvTSQo",
-  "yt_at": "2026-12-22T00:00:00Z"
+  "yt_err": "HOLD: перерендер без мата 20.12, снять после замены ассета",
+  "old_yt": "ZuP7sBvTSQo"
  }
 }
