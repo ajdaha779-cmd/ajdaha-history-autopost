@@ -13,17 +13,21 @@ ORDER = ["35_ablai", "K01_mongol_knight", "37_baybars", "B07_kalka", "19_babur",
          "E09_voynich", "E10_knight_samurai",
          "E11_simo_hayha", "E12_db_cooper",
          "E13_tunguska", "E14_gladiator_ninja",
-         "E15_ching_shih"]  # по 2 в день; None = пропуск слота
+         "E15_ching_shih",
+         # перезалив с запиканным матом: оригиналы получили 18+ (мат рядом со смертью) и не попадали в ленту Shorts
+         ("E01_christmas_truce", "r"),  # 23.12 19:00 NY = 24.12 сочельник
+         ("E08_aztec_conquistador", "r"), ("K01_mongol_knight", "r")]  # по 2 в день; None = пропуск слота
 SLOTS = ["12:00", "19:00"]
 NY = -5
 out = []
 for n, ep in enumerate(ORDER):
     if ep is None: continue
+    ep, suf = ep if isinstance(ep, tuple) else (ep, "")
     folder = os.path.join(EP, ep)
     vids = [f for f in os.listdir(folder) if f.endswith("_en_v1.mp4")] if os.path.isdir(folder) else []
     local = datetime.datetime.combine(START + datetime.timedelta(days=n // 2), datetime.time.fromisoformat(SLOTS[n % 2]))
     when = local + datetime.timedelta(hours=4 - NY)
-    key = "EN_" + ep
+    key = "EN_" + ep + ("_" + suf if suf else "")
     if not vids or not os.path.exists(os.path.join(folder, "post_en.txt")):
         print("ещё не готов:", ep)
         out.append({"key": key, "pending": True, "publish_baku": when.isoformat(), "instagram": False, "asset": key + ".mp4", "title": "", "description": "", "tags": [], "long": False})
