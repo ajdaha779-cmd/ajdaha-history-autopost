@@ -16,7 +16,7 @@ ORDER = ["35_ablai", "K01_mongol_knight", "37_baybars", "B07_kalka", "19_babur",
          "E15_ching_shih",
          # перезалив с запиканным матом: оригиналы получили 18+ (мат рядом со смертью) и не попадали в ленту Shorts
          ("E01_christmas_truce", "r"),  # 23.12 19:00 NY = 24.12 сочельник
-         ("E08_aztec_conquistador", "r"), ("K01_mongol_knight", "r")]  # по 2 в день; None = пропуск слота
+         ("E08_aztec_conquistador", "r")]  # по 2 в день; None = пропуск слота
 SLOTS = ["12:00", "19:00"]
 NY = -5
 out = []
