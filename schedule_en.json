@@ -654,14 +654,23 @@
  },
  {
   "key": "EN_E19_emu_war",
-  "pending": true,
-  "publish_baku": "2026-12-26T21:00:00",
-  "instagram": false,
+  "file": "emu_war_en_v1.mp4",
   "asset": "EN_E19_emu_war.mp4",
-  "title": "",
-  "description": "",
-  "tags": [],
-  "long": false
+  "publish_baku": "2026-12-26T21:00:00",
+  "title": "Australia sent machine guns against emus — and lost? #shorts",
+  "description": "November 1932. Two soldiers, two Lewis guns and 10,000 rounds against about 20,000 emus in Western Australia. Jammed guns, a truck that couldn't keep up, a retreat after six days. At the end — a fact check: was it really a war, and did Australia really lose? 🐦📰\n\nSources: Wikipedia \"Emu War\"; National Geographic; Australian Geographic; Sunday Herald (Sydney), 5 July 1953; West Australian, 9 Nov 1932.\n\nWhat if the army had stayed all winter? Tell me in the comments 👇 I'm reading everything.\n\n#history #emuwar #australia #emu #funnyhistory #historyfacts #shorts",
+  "tags": [
+   "history",
+   "emuwar",
+   "australia",
+   "emu",
+   "funnyhistory",
+   "historyfacts"
+  ],
+  "local_time": "12:00 NY",
+  "long": false,
+  "instagram": false,
+  "size_mb": 27.0
  },
  {
   "key": "EN_E20_mongol_samurai",
