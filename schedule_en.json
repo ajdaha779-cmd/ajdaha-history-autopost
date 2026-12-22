@@ -633,14 +633,24 @@
  },
  {
   "key": "EN_E18_zulu_redcoat",
-  "pending": true,
-  "publish_baku": "2026-12-26T04:00:00",
-  "instagram": false,
+  "file": "zulu_redcoat_en_v1.mp4",
   "asset": "EN_E18_zulu_redcoat.mp4",
-  "title": "",
-  "description": "",
-  "tags": [],
-  "long": false
+  "publish_baku": "2026-12-26T04:00:00",
+  "title": "Spears vs rifles: the day the spears won — Zulu vs Redcoat #shorts",
+  "description": "1879. A Zulu army with shields and stabbing spears destroys a British camp armed with Martini-Henry rifles at Isandlwana — and the same night, 150 redcoats behind sacks of grain hold off thousands at Rorke's Drift. Who really wins? At the end — a fact check on the famous ammunition-box story ⚔️🛡️\n\nSources: National Army Museum; Ian Knight, The Sun Turned Black; Mike Snook, How Can Man Die Better; 2000 Isandlwana archaeological survey; NASA eclipse catalogue.\n\nWhat if Isandlwana's camp had been fortified like Rorke's Drift? Tell me in the comments 👇 I'm reading everything.\n\n#history #zulu #isandlwana #rorkesdrift #whowouldwin #britishempire #historyfacts #shorts",
+  "tags": [
+   "history",
+   "zulu",
+   "isandlwana",
+   "rorkesdrift",
+   "whowouldwin",
+   "britishempire",
+   "historyfacts"
+  ],
+  "local_time": "19:00 NY",
+  "long": false,
+  "instagram": false,
+  "size_mb": 12.1
  },
  {
   "key": "EN_E19_emu_war",
