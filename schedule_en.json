@@ -591,14 +591,24 @@
  },
  {
   "key": "EN_E16_spartan_samurai",
-  "pending": true,
-  "publish_baku": "2026-12-25T04:00:00",
-  "instagram": false,
+  "file": "spartan_samurai_en_v1.mp4",
   "asset": "EN_E16_spartan_samurai.mp4",
-  "title": "",
-  "description": "",
-  "tags": [],
-  "long": false
+  "publish_baku": "2026-12-25T04:00:00",
+  "title": "Spartan vs Samurai: who actually wins? #shorts",
+  "description": "A Spartan hoplite from 480 BC against a samurai from 1570 — bronze shield and spear against iron plate, bow and katana. Two rounds, an honest verdict, and a fact check on the \"300\" and the katana myth ⚔️🏺\n\nSources: Herodotus via Wikipedia & World History Encyclopedia; Met Museum; Plutarch's Life of Lycurgus; Thomas Conlan, State of War (2003); Samurai Art Museum.\n\nWhat if three hundred Spartans had landed at Nagashino in 1575? Tell me in the comments 👇 I'm reading everything.\n\n#history #sparta #samurai #whowouldwin #thermopylae #japan #historyfacts #shorts",
+  "tags": [
+   "history",
+   "sparta",
+   "samurai",
+   "whowouldwin",
+   "thermopylae",
+   "japan",
+   "historyfacts"
+  ],
+  "local_time": "19:00 NY",
+  "long": false,
+  "instagram": false,
+  "size_mb": 12.4
  },
  {
   "key": "EN_E17_mary_celeste",
