@@ -16,7 +16,14 @@ ORDER = ["35_ablai", "K01_mongol_knight", "37_baybars", "B07_kalka", "19_babur",
          "E15_ching_shih",
          # перезалив с запиканным матом: оригиналы получили 18+ (мат рядом со смертью) и не попадали в ленту Shorts
          ("E01_christmas_truce", "r"),  # 23.12 19:00 NY = 24.12 сочельник
-         ("E08_aztec_conquistador", "r")]  # по 2 в день; None = пропуск слота
+         ("E08_aztec_conquistador", "r"),
+         # новая партия (выбор 22.12: «делай подряд»), без мата
+         "E16_spartan_samurai", "E17_mary_celeste",
+         "E18_zulu_redcoat", "E19_emu_war",
+         "E20_mongol_samurai", "E21_roanoke",
+         "E22_pirate_ninja", "E23_ghost_army",
+         "E24_onoda", "E25_violet_jessop",
+         "E26_karansebes", "E27_mad_jack"]  # по 2 в день; None = пропуск слота
 SLOTS = ["12:00", "19:00"]
 NY = -5
 out = []
