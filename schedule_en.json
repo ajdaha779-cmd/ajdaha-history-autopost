@@ -612,14 +612,24 @@
  },
  {
   "key": "EN_E17_mary_celeste",
-  "pending": true,
-  "publish_baku": "2026-12-25T21:00:00",
-  "instagram": false,
+  "file": "mary_celeste_en_v1.mp4",
   "asset": "EN_E17_mary_celeste.mp4",
-  "title": "",
-  "description": "",
-  "tags": [],
-  "long": false
+  "publish_baku": "2026-12-25T21:00:00",
+  "title": "A ship found sailing on her own — with nobody aboard #shorts",
+  "description": "December 1872. The Mary Celeste is found drifting between the Azores and Portugal: cargo intact, food aboard, lifeboat gone, and all ten people vanished. What really happened — and where the famous \"warm tea on the table\" story actually came from ⚓🕯️\n\nSources: Royal Museums Greenwich; Smithsonian Magazine; Gibraltar court testimony (Dalhousie University Archives); C. E. Fay, \"Mary Celeste: The Odyssey of an Abandoned Ship\".\n\nWhat if Captain Briggs had simply stayed on board? Tell me in the comments 👇 I'm reading everything.\n\n#history #maryceleste #ghostship #mystery #sailing #historyfacts #unsolved #shorts",
+  "tags": [
+   "history",
+   "maryceleste",
+   "ghostship",
+   "mystery",
+   "sailing",
+   "historyfacts",
+   "unsolved"
+  ],
+  "local_time": "12:00 NY",
+  "long": false,
+  "instagram": false,
+  "size_mb": 12.5
  },
  {
   "key": "EN_E18_zulu_redcoat",
