@@ -696,14 +696,24 @@
  },
  {
   "key": "EN_E21_roanoke",
-  "pending": true,
-  "publish_baku": "2026-12-27T21:00:00",
-  "instagram": false,
+  "file": "roanoke_en_v1.mp4",
   "asset": "EN_E21_roanoke.mp4",
-  "title": "",
-  "description": "",
-  "tags": [],
-  "long": false
+  "publish_baku": "2026-12-27T21:00:00",
+  "title": "115 people vanished — and left one word carved on a post #shorts",
+  "description": "1587: over a hundred English colonists settle Roanoke Island. When John White finally returns in 1590, the houses are gone, there are no bodies — only \"CROATOAN\" carved on a post. Three theories, and an honest fact check on the \"evidence\" 🪓🗺️\n\nSources: National Park Service (Fort Raleigh); Smithsonian Magazine; National Geographic; British Museum / First Colony Foundation; NCpedia.\n\nWhat if John White had made it back in 1588? Tell me in the comments 👇 I'm reading everything.\n\n#history #roanoke #lostcolony #mystery #archaeology #americanhistory #historyfacts #shorts",
+  "tags": [
+   "history",
+   "roanoke",
+   "lostcolony",
+   "mystery",
+   "archaeology",
+   "americanhistory",
+   "historyfacts"
+  ],
+  "local_time": "12:00 NY",
+  "long": false,
+  "instagram": false,
+  "size_mb": 13.1
  },
  {
   "key": "EN_E22_pirate_ninja",
