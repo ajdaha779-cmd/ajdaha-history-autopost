@@ -674,14 +674,25 @@
  },
  {
   "key": "EN_E20_mongol_samurai",
-  "pending": true,
-  "publish_baku": "2026-12-27T04:00:00",
-  "instagram": false,
+  "file": "mongol_samurai_en_v1.mp4",
   "asset": "EN_E20_mongol_samurai.mp4",
-  "title": "",
-  "description": "",
-  "tags": [],
-  "long": false
+  "publish_baku": "2026-12-27T04:00:00",
+  "title": "The Mongols conquered half the world. Then they met the samurai #shorts",
+  "description": "1274 and 1281: Kublai Khan sends two huge fleets against Japan — composite bows, drums, gongs and real gunpowder bombs against samurai horse archers, a 20 km stone wall and night raids in small boats. Who actually won? At the end — a fact check on the \"divine wind\" and a famous scroll 🏯🌊\n\nSources: Britannica; National Archives of Japan; T. Conlan, In Little Need of Divine Intervention (2001); R. Sasaki, The Origin of the Lost Fleet of the Mongol Empire (2008); nippon.com.\n\nWhat if the typhoon had missed in 1281? Tell me in the comments 👇 I'm reading everything.\n\n#history #mongols #samurai #japan #kamikaze #kublaikhan #whowouldwin #historyfacts #shorts",
+  "tags": [
+   "history",
+   "mongols",
+   "samurai",
+   "japan",
+   "kamikaze",
+   "kublaikhan",
+   "whowouldwin",
+   "historyfacts"
+  ],
+  "local_time": "19:00 NY",
+  "long": false,
+  "instagram": false,
+  "size_mb": 24.1
  },
  {
   "key": "EN_E21_roanoke",
