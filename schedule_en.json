@@ -799,14 +799,24 @@
  },
  {
   "key": "EN_E26_karansebes",
-  "pending": true,
-  "publish_baku": "2026-12-30T04:00:00",
-  "instagram": false,
+  "file": "karansebes_en_v1.mp4",
   "asset": "EN_E26_karansebes.mp4",
-  "title": "",
-  "description": "",
-  "tags": [],
-  "long": false
+  "publish_baku": "2026-12-30T04:00:00",
+  "title": "The army that lost a battle — to itself #shorts",
+  "description": "September 1788: hussars, a barrel of schnapps, a shout of \"Turks!\" — and the Austrian army opens fire on itself in the dark. That's the famous story. At the end — a fact check on what the 1788 reports actually say 🍺⚔️\n\nSources: Real Zeitung (Erlangen, 7 Oct 1788); Politisches Journal (1788); Oestreichische militärische Zeitschrift (1831); A. J. Gross-Hoffinger (1847); O. Criste, Kriege unter Kaiser Josef II. (1904).\n\nWhat if the Ottomans had actually been there that night? Tell me in the comments 👇 I'm reading everything.\n\n#history #karansebes #austria #ottomanempire #militaryhistory #mythbusting #historyfacts #shorts",
+  "tags": [
+   "history",
+   "karansebes",
+   "austria",
+   "ottomanempire",
+   "militaryhistory",
+   "mythbusting",
+   "historyfacts"
+  ],
+  "local_time": "19:00 NY",
+  "long": false,
+  "instagram": false,
+  "size_mb": 23.3
  },
  {
   "key": "EN_E27_mad_jack",
