@@ -758,14 +758,24 @@
  },
  {
   "key": "EN_E24_onoda",
-  "pending": true,
-  "publish_baku": "2026-12-29T04:00:00",
-  "instagram": false,
+  "file": "onoda_en_v1.mp4",
   "asset": "EN_E24_onoda.mp4",
-  "title": "",
-  "description": "",
-  "tags": [],
-  "long": false
+  "publish_baku": "2026-12-29T04:00:00",
+  "title": "He kept fighting World War Two until 1974 #shorts",
+  "description": "Japan surrendered in 1945, but Lieutenant Hiroo Onoda kept fighting in the jungle of Lubang Island for 29 more years — sure that every leaflet and newspaper was an enemy trick. Here's how he was finally found, and the darker part of the story that rarely makes the legend 🌴📓\n\nSources: Onoda's memoir \"No Surrender\"; USNI News and AP obituaries (2014); HistoryNet (2023); SBS News (2022); US National Archives blog.\n\nWhat if Suzuki had never gone looking? Tell me in the comments 👇 I'm reading everything.\n\n#history #onoda #ww2 #japan #philippines #historyfacts #military #shorts",
+  "tags": [
+   "history",
+   "onoda",
+   "ww2",
+   "japan",
+   "philippines",
+   "historyfacts",
+   "military"
+  ],
+  "local_time": "19:00 NY",
+  "long": false,
+  "instagram": false,
+  "size_mb": 23.8
  },
  {
   "key": "EN_E25_violet_jessop",
