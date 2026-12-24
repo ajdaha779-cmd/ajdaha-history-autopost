@@ -737,14 +737,24 @@
  },
  {
   "key": "EN_E23_ghost_army",
-  "pending": true,
-  "publish_baku": "2026-12-28T21:00:00",
-  "instagram": false,
+  "file": "ghost_army_en_v1.mp4",
   "asset": "EN_E23_ghost_army.mp4",
-  "title": "",
-  "description": "",
-  "tags": [],
-  "long": false
+  "publish_baku": "2026-12-28T21:00:00",
+  "title": "In 1944 the US Army went to war with rubber tanks #shorts",
+  "description": "The Ghost Army: 1,100 artists, sound men and radio operators who faked whole divisions with inflatable tanks, giant speakers and fake radio chatter — and stayed secret until 1996. At the end — a fact check on the failures and the famous \"lives saved\" number 🎈🪖\n\nSources: Ghost Army Legacy Project archive; National WWII Museum; Smithsonian Magazine; NPR (2024); War on the Rocks (2018).\n\nWhat if a German patrol had walked right into the rubber tanks? Tell me in the comments 👇 I'm reading everything.\n\n#history #ghostarmy #ww2 #worldwar2 #deception #military #historyfacts #shorts",
+  "tags": [
+   "history",
+   "ghostarmy",
+   "ww2",
+   "worldwar2",
+   "deception",
+   "military",
+   "historyfacts"
+  ],
+  "local_time": "12:00 NY",
+  "long": false,
+  "instagram": false,
+  "size_mb": 13.3
  },
  {
   "key": "EN_E24_onoda",
