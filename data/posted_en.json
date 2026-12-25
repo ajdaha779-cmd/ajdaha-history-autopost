@@ -1,6 +1,6 @@
 {
  "_yt_quota": {
-  "day": "2026-12-24",
+  "day": "2026-12-25",
   "n": 2
  },
  "EN_35_ablai": {
@@ -130,5 +130,13 @@
  "EN_E16_spartan_samurai": {
   "yt": "BwYKTB8A398",
   "yt_at": "2026-12-25T00:00:00Z"
+ },
+ "EN_E17_mary_celeste": {
+  "yt": "V6MUV5_rkXE",
+  "yt_at": "2026-12-25T17:00:00Z"
+ },
+ "EN_E18_zulu_redcoat": {
+  "yt": "n2WT1xdm4qQ",
+  "yt_at": "2026-12-26T00:00:00Z"
  }
 }
