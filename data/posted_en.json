@@ -1,6 +1,6 @@
 {
  "_yt_quota": {
-  "day": "2026-12-26",
+  "day": "2026-12-27",
   "n": 2
  },
  "EN_35_ablai": {
@@ -146,5 +146,13 @@
  "EN_E20_mongol_samurai": {
   "yt": "G7NhanIJ9p8",
   "yt_at": "2026-12-27T00:00:00Z"
+ },
+ "EN_E21_roanoke": {
+  "yt": "Dj0KObSfopA",
+  "yt_at": "2026-12-27T17:00:00Z"
+ },
+ "EN_E22_pirate_ninja": {
+  "yt": "TO1LqyxFQBs",
+  "yt_at": "2026-12-28T00:00:00Z"
  }
 }
