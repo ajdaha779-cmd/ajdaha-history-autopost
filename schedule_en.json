@@ -926,14 +926,24 @@
  },
  {
   "key": "EN_E32_templar_mamluk",
-  "pending": true,
-  "publish_baku": "2027-01-02T04:00:00",
-  "instagram": false,
+  "file": "templar_mamluk_en_v1.mp4",
   "asset": "EN_E32_templar_mamluk.mp4",
-  "title": "",
-  "description": "",
-  "tags": [],
-  "long": false
+  "publish_baku": "2027-01-02T04:00:00",
+  "title": "Monks who swore to fight vs slaves who became kings #shorts",
+  "description": "Knights Templar vs Mamluks — they really met: La Forbie 1244, the trap at Mansurah 1250, the fall of Acre 1291. A charge of steel against a lifetime of horse archery. Who wins? At the end — a fact check on the Templar treasure and Friday the 13th ⚔️🏰\n\nSources: Wikipedia (Knights Templar; Battle of La Forbie; Battle of Mansurah 1250; Siege of Acre 1291); Malcolm Barber, The New Knighthood; Upton-Ward, The Rule of the Templars; Mamluk Studies Review (U. Chicago).\n\nWhat if the Templars had won at Mansurah? Tell me in the comments 👇 I'm reading everything.\n\n#history #knightstemplar #mamluks #crusades #medievalhistory #baybars #historyfacts #shorts",
+  "tags": [
+   "history",
+   "knightstemplar",
+   "mamluks",
+   "crusades",
+   "medievalhistory",
+   "baybars",
+   "historyfacts"
+  ],
+  "local_time": "19:00 NY",
+  "long": false,
+  "instagram": false,
+  "size_mb": 49.0
  },
  {
   "key": "EN_E33_cambyses",
