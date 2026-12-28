@@ -23,7 +23,14 @@ ORDER = ["35_ablai", "K01_mongol_knight", "37_baybars", "B07_kalka", "19_babur",
          "E20_mongol_samurai", "E21_roanoke",
          "E22_pirate_ninja", "E23_ghost_army",
          "E24_onoda", "E25_violet_jessop",
-         "E26_karansebes", "E27_mad_jack"]  # по 2 в день; None = пропуск слота
+         "E26_karansebes", "E27_mad_jack",
+         # январская партия (выбор 29.12: «делай подряд»)
+         "E28_viking_samurai", "E29_flight19",
+         "E30_immortal_spartan", "E31_lake_nyos",
+         "E32_templar_mamluk", "E33_cambyses",
+         "E34_hussar_janissary", "E35_halifax",
+         "E36_gurkha_samurai", "E37_tambora_1816",
+         "E38_petrov", "E39_wojtek"]  # по 2 в день; None = пропуск слота
 SLOTS = ["12:00", "19:00"]
 NY = -5
 out = []

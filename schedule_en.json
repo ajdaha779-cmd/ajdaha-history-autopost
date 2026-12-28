@@ -838,5 +838,137 @@
   "long": false,
   "instagram": false,
   "size_mb": 10.8
+ },
+ {
+  "key": "EN_E28_viking_samurai",
+  "pending": true,
+  "publish_baku": "2026-12-31T04:00:00",
+  "instagram": false,
+  "asset": "EN_E28_viking_samurai.mp4",
+  "title": "",
+  "description": "",
+  "tags": [],
+  "long": false
+ },
+ {
+  "key": "EN_E29_flight19",
+  "pending": true,
+  "publish_baku": "2026-12-31T21:00:00",
+  "instagram": false,
+  "asset": "EN_E29_flight19.mp4",
+  "title": "",
+  "description": "",
+  "tags": [],
+  "long": false
+ },
+ {
+  "key": "EN_E30_immortal_spartan",
+  "pending": true,
+  "publish_baku": "2027-01-01T04:00:00",
+  "instagram": false,
+  "asset": "EN_E30_immortal_spartan.mp4",
+  "title": "",
+  "description": "",
+  "tags": [],
+  "long": false
+ },
+ {
+  "key": "EN_E31_lake_nyos",
+  "pending": true,
+  "publish_baku": "2027-01-01T21:00:00",
+  "instagram": false,
+  "asset": "EN_E31_lake_nyos.mp4",
+  "title": "",
+  "description": "",
+  "tags": [],
+  "long": false
+ },
+ {
+  "key": "EN_E32_templar_mamluk",
+  "pending": true,
+  "publish_baku": "2027-01-02T04:00:00",
+  "instagram": false,
+  "asset": "EN_E32_templar_mamluk.mp4",
+  "title": "",
+  "description": "",
+  "tags": [],
+  "long": false
+ },
+ {
+  "key": "EN_E33_cambyses",
+  "pending": true,
+  "publish_baku": "2027-01-02T21:00:00",
+  "instagram": false,
+  "asset": "EN_E33_cambyses.mp4",
+  "title": "",
+  "description": "",
+  "tags": [],
+  "long": false
+ },
+ {
+  "key": "EN_E34_hussar_janissary",
+  "pending": true,
+  "publish_baku": "2027-01-03T04:00:00",
+  "instagram": false,
+  "asset": "EN_E34_hussar_janissary.mp4",
+  "title": "",
+  "description": "",
+  "tags": [],
+  "long": false
+ },
+ {
+  "key": "EN_E35_halifax",
+  "pending": true,
+  "publish_baku": "2027-01-03T21:00:00",
+  "instagram": false,
+  "asset": "EN_E35_halifax.mp4",
+  "title": "",
+  "description": "",
+  "tags": [],
+  "long": false
+ },
+ {
+  "key": "EN_E36_gurkha_samurai",
+  "pending": true,
+  "publish_baku": "2027-01-04T04:00:00",
+  "instagram": false,
+  "asset": "EN_E36_gurkha_samurai.mp4",
+  "title": "",
+  "description": "",
+  "tags": [],
+  "long": false
+ },
+ {
+  "key": "EN_E37_tambora_1816",
+  "pending": true,
+  "publish_baku": "2027-01-04T21:00:00",
+  "instagram": false,
+  "asset": "EN_E37_tambora_1816.mp4",
+  "title": "",
+  "description": "",
+  "tags": [],
+  "long": false
+ },
+ {
+  "key": "EN_E38_petrov",
+  "pending": true,
+  "publish_baku": "2027-01-05T04:00:00",
+  "instagram": false,
+  "asset": "EN_E38_petrov.mp4",
+  "title": "",
+  "description": "",
+  "tags": [],
+  "long": false
+ },
+ {
+  "key": "EN_E39_wojtek",
+  "pending": true,
+  "publish_baku": "2027-01-05T21:00:00",
+  "instagram": false,
+  "asset": "EN_E39_wojtek.mp4",
+  "title": "",
+  "description": "",
+  "tags": [],
+  "long": false
  }
 ]
