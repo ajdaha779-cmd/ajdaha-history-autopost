@@ -862,14 +862,25 @@
  },
  {
   "key": "EN_E29_flight19",
-  "pending": true,
-  "publish_baku": "2026-12-31T21:00:00",
-  "instagram": false,
+  "file": "flight19_en_v1.mp4",
   "asset": "EN_E29_flight19.mp4",
-  "title": "",
-  "description": "",
-  "tags": [],
-  "long": false
+  "publish_baku": "2026-12-31T21:00:00",
+  "title": "5 Navy bombers vanished in 1945 — then the search plane did too #shorts",
+  "description": "5 December 1945. Flight 19 — five Avenger torpedo bombers and 14 men — gets lost on a training flight off Florida, and the flying boat sent to find them disappears with 13 more. Real radio messages, the Navy's verdict, and a fact check on the Bermuda Triangle ✈️🧭\n\nSources: Wikipedia; National Archives (Prologue); Naval History and Heritage Command; NOAA; Aviation Safety Network.\n\nWhat if Taylor had switched frequencies when they asked? Tell me in the comments 👇 I'm reading everything.\n\n#history #flight19 #bermudatriangle #navy #aviation #mystery #ww2 #historyfacts #shorts",
+  "tags": [
+   "history",
+   "flight19",
+   "bermudatriangle",
+   "navy",
+   "aviation",
+   "mystery",
+   "ww2",
+   "historyfacts"
+  ],
+  "local_time": "12:00 NY",
+  "long": false,
+  "instagram": false,
+  "size_mb": 10.3
  },
  {
   "key": "EN_E30_immortal_spartan",
