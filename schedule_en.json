@@ -884,14 +884,24 @@
  },
  {
   "key": "EN_E30_immortal_spartan",
-  "pending": true,
-  "publish_baku": "2027-01-01T04:00:00",
-  "instagram": false,
+  "file": "immortal_spartan_en_v1.mp4",
   "asset": "EN_E30_immortal_spartan.mp4",
-  "title": "",
-  "description": "",
-  "tags": [],
-  "long": false
+  "publish_baku": "2027-01-01T04:00:00",
+  "title": "Everyone knows the 300. Who were the men who beat them? #shorts",
+  "description": "Thermopylae, 480 BC, told from the Persian side: the Immortals, Xerxes' 10,000 elite — wicker shields, bows, scale armour — against the Spartan hoplite. Who wins man for man, and who won the battle? At the end — a fact check on the name \"Immortals\" and Herodotus' millions 🏛️🛡️\n\nSources: Herodotus, Histories book 7; Encyclopaedia Iranica; Livius.org; Britannica; World History Encyclopedia.\n\nWhat if Ephialtes had never shown them the path? Tell me in the comments 👇 I'm reading everything.\n\n#history #thermopylae #persia #sparta #immortals #ancienthistory #historyfacts #shorts",
+  "tags": [
+   "history",
+   "thermopylae",
+   "persia",
+   "sparta",
+   "immortals",
+   "ancienthistory",
+   "historyfacts"
+  ],
+  "local_time": "19:00 NY",
+  "long": false,
+  "instagram": false,
+  "size_mb": 19.2
  },
  {
   "key": "EN_E31_lake_nyos",
