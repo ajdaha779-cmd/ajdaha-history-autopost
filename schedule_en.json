@@ -905,14 +905,24 @@
  },
  {
   "key": "EN_E31_lake_nyos",
-  "pending": true,
-  "publish_baku": "2027-01-01T21:00:00",
-  "instagram": false,
+  "file": "lake_nyos_en_v1.mp4",
   "asset": "EN_E31_lake_nyos.mp4",
-  "title": "",
-  "description": "",
-  "tags": [],
-  "long": false
+  "publish_baku": "2027-01-01T21:00:00",
+  "title": "A lake killed 1,746 people in one night — without fire or flood #shorts",
+  "description": "21 August 1986, Cameroon. Lake Nyos quietly released a cloud of carbon dioxide that rolled downhill through sleeping villages. Here's the physics of a \"limnic eruption\", the pipes that now defuse the lake — and a fact check on the \"poison gas\" myth 🌊🫧\n\nSources: Kling et al. (Science, 1987); USGS; Earth Magazine; Wikipedia \"Lake Nyos disaster\".\n\nWhat if Lake Kivu ever did the same? Tell me in the comments 👇 I'm reading everything.\n\n#history #lakenyos #cameroon #science #geology #disaster #historyfacts #shorts",
+  "tags": [
+   "history",
+   "lakenyos",
+   "cameroon",
+   "science",
+   "geology",
+   "disaster",
+   "historyfacts"
+  ],
+  "local_time": "12:00 NY",
+  "long": false,
+  "instagram": false,
+  "size_mb": 14.5
  },
  {
   "key": "EN_E32_templar_mamluk",
