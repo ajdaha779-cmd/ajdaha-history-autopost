@@ -841,14 +841,24 @@
  },
  {
   "key": "EN_E28_viking_samurai",
-  "pending": true,
-  "publish_baku": "2026-12-31T04:00:00",
-  "instagram": false,
+  "file": "viking_samurai_en_v1.mp4",
   "asset": "EN_E28_viking_samurai.mp4",
-  "title": "",
-  "description": "",
-  "tags": [],
-  "long": false
+  "publish_baku": "2026-12-31T04:00:00",
+  "title": "Viking vs Samurai — the terrain picks the winner #shorts",
+  "description": "A Viking raider from 900 AD against a Genpei War samurai from 1180: shield wall against mounted archers, axes against naginata. They never met — so we stage two rounds, and the fact check sinks the horned helmet for good ⚔️🏹\n\nSources: National Museum of Denmark; Museum of Cultural History, Oslo (Gjermundbu helmet); Karl Friday, \"Samurai, Warfare and the State\" (2004); Samurai Museum Berlin; the poem Haraldskvæði (c. 900).\n\nWhat if the Vikings had sailed all the way to Japan? Tell me in the comments 👇 I'm reading everything.\n\n#history #vikings #samurai #whowouldwin #medieval #japan #historyfacts #shorts",
+  "tags": [
+   "history",
+   "vikings",
+   "samurai",
+   "whowouldwin",
+   "medieval",
+   "japan",
+   "historyfacts"
+  ],
+  "local_time": "19:00 NY",
+  "long": false,
+  "instagram": false,
+  "size_mb": 14.9
  },
  {
   "key": "EN_E29_flight19",
