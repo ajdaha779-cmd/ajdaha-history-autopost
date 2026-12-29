@@ -1052,14 +1052,23 @@
  },
  {
   "key": "EN_E38_petrov",
-  "pending": true,
-  "publish_baku": "2027-01-05T04:00:00",
-  "instagram": false,
+  "file": "petrov_en_v1.mp4",
   "asset": "EN_E38_petrov.mp4",
-  "title": "",
-  "description": "",
-  "tags": [],
-  "long": false
+  "publish_baku": "2027-01-05T04:00:00",
+  "title": "A computer said America launched nukes. One man said no #shorts",
+  "description": "Just after midnight on 26 September 1983, a Soviet early-warning screen flashed START — five US missiles inbound. Lieutenant Colonel Stanislav Petrov reported a malfunction instead. At the end — a fact check on \"the man who saved the world\" ☢️🖥️\n\nSources: Wikipedia; RFE/RL; BBC (Petrov interview, 2013); Physics Today; The Guardian; Pavel Podvig.\n\nWhat if Petrov had reported an attack? Tell me in the comments 👇 I'm reading everything.\n\n#history #coldwar #stanislavpetrov #nuclear #1983 #historyfacts #shorts",
+  "tags": [
+   "history",
+   "coldwar",
+   "stanislavpetrov",
+   "nuclear",
+   "1983",
+   "historyfacts"
+  ],
+  "local_time": "19:00 NY",
+  "long": false,
+  "instagram": false,
+  "size_mb": 14.7
  },
  {
   "key": "EN_E39_wojtek",
