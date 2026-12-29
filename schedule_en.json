@@ -989,14 +989,24 @@
  },
  {
   "key": "EN_E35_halifax",
-  "pending": true,
-  "publish_baku": "2027-01-03T21:00:00",
-  "instagram": false,
+  "file": "halifax_en_v1.mp4",
   "asset": "EN_E35_halifax.mp4",
-  "title": "",
-  "description": "",
-  "tags": [],
-  "long": false
+  "publish_baku": "2027-01-03T21:00:00",
+  "title": "9:04 a.m. — the biggest man-made blast the world had seen #shorts",
+  "description": "6 December 1917. A burning French munitions ship drifts into Halifax harbour while crowds gather to watch — and a railway dispatcher stays at his key to warn the trains. At the end — a fact check on the famous \"saved train\" story 🕰️🚂\n\nSources: Maritime Museum of the Atlantic; The Canadian Encyclopedia; Massachusetts Historical Society; Guinness World Records; Wikipedia (Halifax Explosion, Vince Coleman).\n\nWhat if the crew's warnings had been understood? Tell me in the comments 👇 I'm reading everything.\n\n#history #halifax #halifaxexplosion #novascotia #ww1 #canada #historyfacts #shorts",
+  "tags": [
+   "history",
+   "halifax",
+   "halifaxexplosion",
+   "novascotia",
+   "ww1",
+   "canada",
+   "historyfacts"
+  ],
+  "local_time": "12:00 NY",
+  "long": false,
+  "instagram": false,
+  "size_mb": 23.0
  },
  {
   "key": "EN_E36_gurkha_samurai",
