@@ -1032,14 +1032,23 @@
  },
  {
   "key": "EN_E37_tambora_1816",
-  "pending": true,
-  "publish_baku": "2027-01-04T21:00:00",
-  "instagram": false,
+  "file": "tambora_1816_en_v1.mp4",
   "asset": "EN_E37_tambora_1816.mp4",
-  "title": "",
-  "description": "",
-  "tags": [],
-  "long": false
+  "publish_baku": "2027-01-04T21:00:00",
+  "title": "A volcano cancelled summer in 1816 — and gave us Frankenstein #shorts",
+  "description": "April 1815: Mount Tambora explodes so loudly the British on Java think it's cannon fire. A year later it snows in New England in June, Europe's harvests fail — and a rained-in Mary Shelley starts Frankenstein. At the end — a fact check on the bicycle legend 🌋❄️\n\nSources: Wikipedia; Scientific American; National Geographic; Oppenheimer (2003); Zerefos et al. (2007); NASA; Cycling UK.\n\nWhat if Tambora erupted today? Tell me in the comments 👇 I'm reading everything.\n\n#history #tambora #volcano #yearwithoutasummer #frankenstein #historyfacts #shorts",
+  "tags": [
+   "history",
+   "tambora",
+   "volcano",
+   "yearwithoutasummer",
+   "frankenstein",
+   "historyfacts"
+  ],
+  "local_time": "12:00 NY",
+  "long": false,
+  "instagram": false,
+  "size_mb": 16.9
  },
  {
   "key": "EN_E38_petrov",
