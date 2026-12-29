@@ -968,14 +968,24 @@
  },
  {
   "key": "EN_E34_hussar_janissary",
-  "pending": true,
-  "publish_baku": "2027-01-03T04:00:00",
-  "instagram": false,
+  "file": "hussar_janissary_en_v1.mp4",
   "asset": "EN_E34_hussar_janissary.mp4",
-  "title": "",
-  "description": "",
-  "tags": [],
-  "long": false
+  "publish_baku": "2027-01-03T04:00:00",
+  "title": "They rode into battle with wings on their backs — and won #shorts",
+  "description": "Polish winged hussars vs Ottoman Janissaries — they really met, all the way to Vienna 1683 and the largest cavalry charge on record. A six-metre hollow lance against muskets and the drums of the mehter. Who wins? At the end — a fact check on the famous wings 🪽⚔️\n\nSources: Wikipedia (Polish hussars; Janissary; Battle of Vienna; Battle of Kircholm; Battle of Klushino); Brzezinski, Polish Winged Hussar (Osprey), review in De Re Militari; Wilanów Palace Museum, Battle of Vienna.\n\nWhat if Sobieski had arrived at Vienna one week too late? Tell me in the comments 👇 I'm reading everything.\n\n#history #wingedhussars #janissary #battleofvienna #poland #ottomanempire #historyfacts #shorts",
+  "tags": [
+   "history",
+   "wingedhussars",
+   "janissary",
+   "battleofvienna",
+   "poland",
+   "ottomanempire",
+   "historyfacts"
+  ],
+  "local_time": "19:00 NY",
+  "long": false,
+  "instagram": false,
+  "size_mb": 36.9
  },
  {
   "key": "EN_E35_halifax",
