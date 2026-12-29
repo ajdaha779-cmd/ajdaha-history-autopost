@@ -1010,14 +1010,25 @@
  },
  {
   "key": "EN_E36_gurkha_samurai",
-  "pending": true,
-  "publish_baku": "2027-01-04T04:00:00",
-  "instagram": false,
+  "file": "gurkha_samurai_en_v1.mp4",
   "asset": "EN_E36_gurkha_samurai.mp4",
-  "title": "",
-  "description": "",
-  "tags": [],
-  "long": false
+  "publish_baku": "2027-01-04T04:00:00",
+  "title": "Gurkha vs Japanese soldier, Burma 1944: who really won? #shorts",
+  "description": "1944: two of the most feared soldiers of WWII collide at Imphal and Kohima, the \"Stalingrad of the East\". Kukri vs katana makes a great poster, but rifles, monsoon rain and air drops decided it. At the end, a fact check on the kukri legend 🗡️🌧️\n\nSources: Wikipedia (Battle of Imphal; Battle of Kohima; Gurkha; Kukri; Lachhiman Gurung; Senjinkun); National Army Museum, Battle of Imphal & \"Britain's Greatest Battle\" (2013); London Gazette VC citation (1945).\n\nWhat if Mutaguchi had pushed past Kohima and seized the supply base at Dimapur? Tell me in the comments 👇 I'm reading everything.\n\n#history #gurkha #ww2 #burma #kohima #imphal #japan #historyfacts #shorts",
+  "tags": [
+   "history",
+   "gurkha",
+   "ww2",
+   "burma",
+   "kohima",
+   "imphal",
+   "japan",
+   "historyfacts"
+  ],
+  "local_time": "19:00 NY",
+  "long": false,
+  "instagram": false,
+  "size_mb": 55.9
  },
  {
   "key": "EN_E37_tambora_1816",
