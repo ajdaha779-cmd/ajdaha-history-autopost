@@ -947,14 +947,24 @@
  },
  {
   "key": "EN_E33_cambyses",
-  "pending": true,
-  "publish_baku": "2027-01-02T21:00:00",
-  "instagram": false,
+  "file": "cambyses_en_v1.mp4",
   "asset": "EN_E33_cambyses.mp4",
-  "title": "",
-  "description": "",
-  "tags": [],
-  "long": false
+  "publish_baku": "2027-01-02T21:00:00",
+  "title": "50,000 soldiers walked into the desert — and vanished #shorts",
+  "description": "Around 524 BC, Cambyses II sent 50,000 men across Egypt's Western Desert to the oracle of Siwa. Herodotus says a sandstorm swallowed them all. A Leiden Egyptologist thinks the truth was a lost battle and a royal cover-up. At the end — a fact check 🏜️📜\n\nSources: Herodotus, Histories 3.25–26; Britannica; Leiden University (O. Kaper, 2014); NYU ISAW Amheida excavations; Kaper (2015).\n\nWhat if the army had reached Siwa and silenced the oracle? Tell me in the comments 👇 I'm reading everything.\n\n#history #ancientegypt #persia #cambyses #herodotus #mystery #historyfacts #shorts",
+  "tags": [
+   "history",
+   "ancientegypt",
+   "persia",
+   "cambyses",
+   "herodotus",
+   "mystery",
+   "historyfacts"
+  ],
+  "local_time": "12:00 NY",
+  "long": false,
+  "instagram": false,
+  "size_mb": 26.9
  },
  {
   "key": "EN_E34_hussar_janissary",
