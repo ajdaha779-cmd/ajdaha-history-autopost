@@ -1072,13 +1072,23 @@
  },
  {
   "key": "EN_E39_wojtek",
-  "pending": true,
-  "publish_baku": "2027-01-05T21:00:00",
-  "instagram": false,
+  "file": "wojtek_en_v1.mp4",
   "asset": "EN_E39_wojtek.mp4",
-  "title": "",
-  "description": "",
-  "tags": [],
-  "long": false
+  "publish_baku": "2027-01-05T21:00:00",
+  "title": "The Polish army's 200-kilo private drank beer. He was a bear #shorts",
+  "description": "Wojtek was a bear cub bought in Iran in 1942 who grew up with Polish soldiers, got enlisted as a private to board a British ship, and became the badge of his company at Monte Cassino. At the end — a fact check on the shell-carrying story and the famous \"spy\" 🐻🎖️\n\nSources: Wikipedia; Britannica; British Library; Time (2017); Forces News; Atlas Obscura.\n\nWhat if that British ship had simply refused to take the bear? Tell me in the comments 👇 I'm reading everything.\n\n#history #wojtek #ww2 #poland #montecassino #bear #historyfacts #shorts",
+  "tags": [
+   "history",
+   "wojtek",
+   "ww2",
+   "poland",
+   "montecassino",
+   "bear",
+   "historyfacts"
+  ],
+  "local_time": "12:00 NY",
+  "long": false,
+  "instagram": false,
+  "size_mb": 15.5
  }
 ]
