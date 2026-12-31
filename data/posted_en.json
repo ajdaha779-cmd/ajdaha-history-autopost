@@ -1,6 +1,6 @@
 {
  "_yt_quota": {
-  "day": "2026-12-30",
+  "day": "2026-12-31",
   "n": 2
  },
  "EN_35_ablai": {
@@ -178,5 +178,13 @@
  "EN_E28_viking_samurai": {
   "yt": "I0BIQPH9uSU",
   "yt_at": "2026-12-31T00:00:00Z"
+ },
+ "EN_E29_flight19": {
+  "yt": "M749WMAZy3k",
+  "yt_at": "2026-12-31T17:00:00Z"
+ },
+ "EN_E30_immortal_spartan": {
+  "yt": "HPkC_KhOx3c",
+  "yt_at": "2027-01-01T00:00:00Z"
  }
 }
