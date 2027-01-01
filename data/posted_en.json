@@ -1,6 +1,6 @@
 {
  "_yt_quota": {
-  "day": "2026-12-31",
+  "day": "2027-01-01",
   "n": 2
  },
  "EN_35_ablai": {
@@ -186,5 +186,13 @@
  "EN_E30_immortal_spartan": {
   "yt": "HPkC_KhOx3c",
   "yt_at": "2027-01-01T00:00:00Z"
+ },
+ "EN_E31_lake_nyos": {
+  "yt": "bX1Z_rTEfgI",
+  "yt_at": "2027-01-01T17:00:00Z"
+ },
+ "EN_E32_templar_mamluk": {
+  "yt": "_KFmQbtTlas",
+  "yt_at": "2027-01-02T00:00:00Z"
  }
 }
