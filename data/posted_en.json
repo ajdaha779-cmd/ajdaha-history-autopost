@@ -1,6 +1,6 @@
 {
  "_yt_quota": {
-  "day": "2027-01-01",
+  "day": "2027-01-02",
   "n": 2
  },
  "EN_35_ablai": {
@@ -194,5 +194,13 @@
  "EN_E32_templar_mamluk": {
   "yt": "_KFmQbtTlas",
   "yt_at": "2027-01-02T00:00:00Z"
+ },
+ "EN_E33_cambyses": {
+  "yt": "yGfNVGzQCGE",
+  "yt_at": "2027-01-02T17:00:00Z"
+ },
+ "EN_E34_hussar_janissary": {
+  "yt": "nye3gKU0xKM",
+  "yt_at": "2027-01-03T00:00:00Z"
  }
 }
